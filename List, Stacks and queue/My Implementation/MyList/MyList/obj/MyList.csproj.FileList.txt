@@ -1,0 +1,5 @@
+bin\Debug\MyList.dll
+bin\Debug\MyList.pdb
+obj\Debug\ResolveAssemblyReference.cache
+obj\Debug\MyList.dll
+obj\Debug\MyList.pdb

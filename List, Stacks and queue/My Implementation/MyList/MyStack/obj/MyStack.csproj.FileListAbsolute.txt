@@ -1,0 +1,7 @@
+D:\Universidad\Pedro Carlos\MyList\MyStack\bin\Debug\MyStack.dll
+D:\Universidad\Pedro Carlos\MyList\MyStack\bin\Debug\MyStack.pdb
+D:\Universidad\Pedro Carlos\MyList\MyStack\bin\Debug\MyList.dll
+D:\Universidad\Pedro Carlos\MyList\MyStack\bin\Debug\MyList.pdb
+D:\Universidad\Pedro Carlos\MyList\MyStack\obj\Debug\ResolveAssemblyReference.cache
+D:\Universidad\Pedro Carlos\MyList\MyStack\obj\Debug\MyStack.dll
+D:\Universidad\Pedro Carlos\MyList\MyStack\obj\Debug\MyStack.pdb

@@ -1,0 +1,25 @@
+I:\Projects\Algorithm Genetics (n-Damas)\Genetic Algorithm\Genetic Algorithm\obj\Debug\ResolveAssemblyReference.cache
+I:\Projects\Algorithm Genetics (n-Damas)\Genetic Algorithm\Genetic Algorithm\bin\Debug\Genetic Algorithm.dll
+I:\Projects\Algorithm Genetics (n-Damas)\Genetic Algorithm\Genetic Algorithm\bin\Debug\Genetic Algorithm.pdb
+I:\Projects\Algorithm Genetics (n-Damas)\Genetic Algorithm\Genetic Algorithm\obj\Debug\Genetic Algorithm.dll
+I:\Projects\Algorithm Genetics (n-Damas)\Genetic Algorithm\Genetic Algorithm\obj\Debug\Genetic Algorithm.pdb
+G:\Projects\Algorithm Genetics (n-Damas)\Genetic Algorithm\Genetic Algorithm\obj\Debug\ResolveAssemblyReference.cache
+G:\Projects\Algorithm Genetics (n-Damas)\Genetic Algorithm\Genetic Algorithm\obj\Debug\Genetic Algorithm.dll
+G:\Projects\Algorithm Genetics (n-Damas)\Genetic Algorithm\Genetic Algorithm\obj\Debug\Genetic Algorithm.pdb
+G:\Projects\Algorithm Genetics (n-Damas)\Genetic Algorithm\Genetic Algorithm\bin\Debug\Genetic Algorithm.dll
+G:\Projects\Algorithm Genetics (n-Damas)\Genetic Algorithm\Genetic Algorithm\bin\Debug\Genetic Algorithm.pdb
+C:\Users\Ernest\Desktop\Algorithm Genetics (n-Damas)\Genetic Algorithm\Genetic Algorithm\bin\Debug\Genetic Algorithm.dll
+C:\Users\Ernest\Desktop\Algorithm Genetics (n-Damas)\Genetic Algorithm\Genetic Algorithm\bin\Debug\Genetic Algorithm.pdb
+C:\Users\Ernest\Desktop\Algorithm Genetics (n-Damas)\Genetic Algorithm\Genetic Algorithm\obj\Debug\ResolveAssemblyReference.cache
+C:\Users\Ernest\Desktop\Algorithm Genetics (n-Damas)\Genetic Algorithm\Genetic Algorithm\obj\Debug\Genetic Algorithm.dll
+C:\Users\Ernest\Desktop\Algorithm Genetics (n-Damas)\Genetic Algorithm\Genetic Algorithm\obj\Debug\Genetic Algorithm.pdb
+J:\Projects\Algorithm Genetics (n-Damas)\Genetic Algorithm\Genetic Algorithm\bin\Debug\Genetic Algorithm.dll
+J:\Projects\Algorithm Genetics (n-Damas)\Genetic Algorithm\Genetic Algorithm\bin\Debug\Genetic Algorithm.pdb
+J:\Projects\Algorithm Genetics (n-Damas)\Genetic Algorithm\Genetic Algorithm\obj\Debug\ResolveAssemblyReference.cache
+J:\Projects\Algorithm Genetics (n-Damas)\Genetic Algorithm\Genetic Algorithm\obj\Debug\Genetic Algorithm.dll
+J:\Projects\Algorithm Genetics (n-Damas)\Genetic Algorithm\Genetic Algorithm\obj\Debug\Genetic Algorithm.pdb
+D:\Universidad\3 Año\Primer Semestre\Proyectos\proyecto de IA\Genetic Algorithm\Genetic Algorithm\bin\Debug\Genetic Algorithm.dll
+D:\Universidad\3 Año\Primer Semestre\Proyectos\proyecto de IA\Genetic Algorithm\Genetic Algorithm\bin\Debug\Genetic Algorithm.pdb
+D:\Universidad\3 Año\Primer Semestre\Proyectos\proyecto de IA\Genetic Algorithm\Genetic Algorithm\obj\Debug\ResolveAssemblyReference.cache
+D:\Universidad\3 Año\Primer Semestre\Proyectos\proyecto de IA\Genetic Algorithm\Genetic Algorithm\obj\Debug\Genetic Algorithm.dll
+D:\Universidad\3 Año\Primer Semestre\Proyectos\proyecto de IA\Genetic Algorithm\Genetic Algorithm\obj\Debug\Genetic Algorithm.pdb

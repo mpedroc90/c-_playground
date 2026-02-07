@@ -1,0 +1,38 @@
+1- Que hago con los metodos que van en contra de los principio de pila y cola.
+por ejemplo remove en pila, debe tener la misma funcionalidad quue en lista o debe siempre elimanr el ultimo elemento que se entro.
+
+2-Como 	quieres que se muestre el copyto...
+(debido que el copytoo es un arrglo que un determinado momento tendra valores) 
+
+3-Como pudiera crear eventos propios que se ejecuten cuando ocurra por ejemplo que se modifique 
+una propiedad de la clase
+
+4-como pudiera referirme de manera general a los elementos de varios componentes de un mismo tipo
+Ej
+quisiera que todos numericupdown en un determinado momento se modifiquen al mismo tiempo.
+
+5- para que se usa el sender y eventerg e(los parametros de un evento) 
+
+6- para que se usa los handle en realidad(explicacion detallada).
+
+
+
+Preguntar a Lizzael, si tiene algun tipo de sentido en cuestiones de eficiencia, crear una herencia de formularios en el proyecto.
+
+Si me pregunta con que objetivo:
+con el objetivo de darle diferentes funcionalidades a los formularios para cada una de la suncionalidades.  
+
+
+
+
+crear un delegado para las diferentes funcionalidades del los campos de entrada 
+Por ejemplo  para validar una campo entero, float o double.
+
+Para el bool tener en cuenta una herencia de formulario. Preguntar un poco acerca de este tema. 
+
+
+
+Errores
+
+
+El insertar de la lista dinamica me esta dando palo.

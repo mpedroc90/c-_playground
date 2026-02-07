@@ -1,0 +1,8 @@
+E:\Pedro Carlos\Works\C#\Graph\Prueba\obj\Debug\Prueba.csprojResolveAssemblyReference.cache
+E:\Pedro Carlos\Works\C#\Graph\Prueba\bin\Debug\Prueba.exe.config
+E:\Pedro Carlos\Works\C#\Graph\Prueba\bin\Debug\Prueba.exe
+E:\Pedro Carlos\Works\C#\Graph\Prueba\bin\Debug\Prueba.pdb
+E:\Pedro Carlos\Works\C#\Graph\Prueba\bin\Debug\Graph.dll
+E:\Pedro Carlos\Works\C#\Graph\Prueba\bin\Debug\Graph.pdb
+E:\Pedro Carlos\Works\C#\Graph\Prueba\obj\Debug\Prueba.exe
+E:\Pedro Carlos\Works\C#\Graph\Prueba\obj\Debug\Prueba.pdb

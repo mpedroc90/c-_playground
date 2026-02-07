@@ -1,0 +1,77 @@
+D:\Universidad\3 Año\Primer Semestre\Proyectos\n-Reinas\n-Reinas\n-Reinas\bin\Debug\n-Reinas.exe.config
+D:\Universidad\3 Año\Primer Semestre\Proyectos\n-Reinas\n-Reinas\n-Reinas\bin\Debug\n-Reinas.exe
+D:\Universidad\3 Año\Primer Semestre\Proyectos\n-Reinas\n-Reinas\n-Reinas\bin\Debug\n-Reinas.pdb
+D:\Universidad\3 Año\Primer Semestre\Proyectos\n-Reinas\n-Reinas\n-Reinas\obj\x86\Debug\ResolveAssemblyReference.cache
+D:\Universidad\3 Año\Primer Semestre\Proyectos\n-Reinas\n-Reinas\n-Reinas\obj\x86\Debug\n_Reinas.Form1.resources
+D:\Universidad\3 Año\Primer Semestre\Proyectos\n-Reinas\n-Reinas\n-Reinas\obj\x86\Debug\n_Reinas.Form2.resources
+D:\Universidad\3 Año\Primer Semestre\Proyectos\n-Reinas\n-Reinas\n-Reinas\obj\x86\Debug\n_Reinas.Properties.Resources.resources
+D:\Universidad\3 Año\Primer Semestre\Proyectos\n-Reinas\n-Reinas\n-Reinas\obj\x86\Debug\GenerateResource.read.1.tlog
+D:\Universidad\3 Año\Primer Semestre\Proyectos\n-Reinas\n-Reinas\n-Reinas\obj\x86\Debug\GenerateResource.write.1.tlog
+D:\Universidad\3 Año\Primer Semestre\Proyectos\n-Reinas\n-Reinas\n-Reinas\obj\x86\Debug\n-Reinas.exe
+D:\Universidad\3 Año\Primer Semestre\Proyectos\n-Reinas\n-Reinas\n-Reinas\obj\x86\Debug\n-Reinas.pdb
+G:\Projects\Algorithm Genetics (n-Damas)\n-Reinas\obj\x86\Debug\ResolveAssemblyReference.cache
+G:\Projects\Algorithm Genetics (n-Damas)\n-Reinas\obj\x86\Debug\n_Reinas.Form1.resources
+G:\Projects\Algorithm Genetics (n-Damas)\n-Reinas\obj\x86\Debug\n_Reinas.Form2.resources
+G:\Projects\Algorithm Genetics (n-Damas)\n-Reinas\obj\x86\Debug\n_Reinas.Properties.Resources.resources
+G:\Projects\Algorithm Genetics (n-Damas)\n-Reinas\obj\x86\Debug\GenerateResource.read.1.tlog
+G:\Projects\Algorithm Genetics (n-Damas)\n-Reinas\obj\x86\Debug\GenerateResource.write.1.tlog
+G:\Projects\Algorithm Genetics (n-Damas)\n-Reinas\obj\x86\Debug\n-Reinas.exe
+G:\Projects\Algorithm Genetics (n-Damas)\n-Reinas\obj\x86\Debug\n-Reinas.pdb
+G:\Projects\Algorithm Genetics (n-Damas)\n-Reinas\bin\Debug\n-Reinas.exe.config
+G:\Projects\Algorithm Genetics (n-Damas)\n-Reinas\bin\Debug\n-Reinas.exe
+G:\Projects\Algorithm Genetics (n-Damas)\n-Reinas\bin\Debug\n-Reinas.pdb
+G:\Projects\Algorithm Genetics (n-Damas)\n-Reinas\bin\Debug\Genetic Algorithm.dll
+G:\Projects\Algorithm Genetics (n-Damas)\n-Reinas\bin\Debug\Genetic Algorithm.pdb
+I:\Projects\Algorithm Genetics (n-Damas)\n-Reinas\bin\Debug\n-Reinas.exe.config
+I:\Projects\Algorithm Genetics (n-Damas)\n-Reinas\obj\x86\Debug\n-Reinas.exe
+I:\Projects\Algorithm Genetics (n-Damas)\n-Reinas\obj\x86\Debug\n-Reinas.pdb
+I:\Projects\Algorithm Genetics (n-Damas)\n-Reinas\bin\Debug\n-Reinas.exe
+I:\Projects\Algorithm Genetics (n-Damas)\n-Reinas\bin\Debug\n-Reinas.pdb
+I:\Projects\Algorithm Genetics (n-Damas)\n-Reinas\bin\Debug\Genetic Algorithm.dll
+I:\Projects\Algorithm Genetics (n-Damas)\n-Reinas\bin\Debug\Genetic Algorithm.pdb
+I:\Projects\Algorithm Genetics (n-Damas)\n-Reinas\obj\x86\Debug\ResolveAssemblyReference.cache
+I:\Projects\Algorithm Genetics (n-Damas)\n-Reinas\obj\x86\Debug\n_Reinas.Form1.resources
+I:\Projects\Algorithm Genetics (n-Damas)\n-Reinas\obj\x86\Debug\n_Reinas.Form2.resources
+I:\Projects\Algorithm Genetics (n-Damas)\n-Reinas\obj\x86\Debug\n_Reinas.Properties.Resources.resources
+I:\Projects\Algorithm Genetics (n-Damas)\n-Reinas\obj\x86\Debug\GenerateResource.read.1.tlog
+I:\Projects\Algorithm Genetics (n-Damas)\n-Reinas\obj\x86\Debug\GenerateResource.write.1.tlog
+C:\Users\Ernest\Desktop\Algorithm Genetics (n-Damas)\n-Reinas\bin\Debug\n-Reinas.exe.config
+C:\Users\Ernest\Desktop\Algorithm Genetics (n-Damas)\n-Reinas\obj\x86\Debug\n-Reinas.exe
+C:\Users\Ernest\Desktop\Algorithm Genetics (n-Damas)\n-Reinas\obj\x86\Debug\n-Reinas.pdb
+C:\Users\Ernest\Desktop\Algorithm Genetics (n-Damas)\n-Reinas\bin\Debug\n-Reinas.exe
+C:\Users\Ernest\Desktop\Algorithm Genetics (n-Damas)\n-Reinas\bin\Debug\n-Reinas.pdb
+C:\Users\Ernest\Desktop\Algorithm Genetics (n-Damas)\n-Reinas\bin\Debug\Genetic Algorithm.dll
+C:\Users\Ernest\Desktop\Algorithm Genetics (n-Damas)\n-Reinas\bin\Debug\Genetic Algorithm.pdb
+C:\Users\Ernest\Desktop\Algorithm Genetics (n-Damas)\n-Reinas\obj\x86\Debug\ResolveAssemblyReference.cache
+C:\Users\Ernest\Desktop\Algorithm Genetics (n-Damas)\n-Reinas\obj\x86\Debug\n_Reinas.Form1.resources
+C:\Users\Ernest\Desktop\Algorithm Genetics (n-Damas)\n-Reinas\obj\x86\Debug\n_Reinas.Form2.resources
+C:\Users\Ernest\Desktop\Algorithm Genetics (n-Damas)\n-Reinas\obj\x86\Debug\n_Reinas.Properties.Resources.resources
+C:\Users\Ernest\Desktop\Algorithm Genetics (n-Damas)\n-Reinas\obj\x86\Debug\GenerateResource.read.1.tlog
+C:\Users\Ernest\Desktop\Algorithm Genetics (n-Damas)\n-Reinas\obj\x86\Debug\GenerateResource.write.1.tlog
+J:\Projects\Algorithm Genetics (n-Damas)\n-Reinas\bin\Debug\n-Reinas.exe.config
+J:\Projects\Algorithm Genetics (n-Damas)\n-Reinas\obj\x86\Debug\n-Reinas.exe
+J:\Projects\Algorithm Genetics (n-Damas)\n-Reinas\obj\x86\Debug\n-Reinas.pdb
+J:\Projects\Algorithm Genetics (n-Damas)\n-Reinas\bin\Debug\n-Reinas.exe
+J:\Projects\Algorithm Genetics (n-Damas)\n-Reinas\bin\Debug\n-Reinas.pdb
+J:\Projects\Algorithm Genetics (n-Damas)\n-Reinas\bin\Debug\Genetic Algorithm.dll
+J:\Projects\Algorithm Genetics (n-Damas)\n-Reinas\bin\Debug\Genetic Algorithm.pdb
+J:\Projects\Algorithm Genetics (n-Damas)\n-Reinas\obj\x86\Debug\ResolveAssemblyReference.cache
+J:\Projects\Algorithm Genetics (n-Damas)\n-Reinas\obj\x86\Debug\n_Reinas.Form1.resources
+J:\Projects\Algorithm Genetics (n-Damas)\n-Reinas\obj\x86\Debug\n_Reinas.Form2.resources
+J:\Projects\Algorithm Genetics (n-Damas)\n-Reinas\obj\x86\Debug\n_Reinas.Properties.Resources.resources
+J:\Projects\Algorithm Genetics (n-Damas)\n-Reinas\obj\x86\Debug\GenerateResource.read.1.tlog
+J:\Projects\Algorithm Genetics (n-Damas)\n-Reinas\obj\x86\Debug\GenerateResource.write.1.tlog
+D:\Universidad\3 Año\Primer Semestre\Proyectos\proyecto de IA\n-Reinas\bin\Debug\n-Reinas.exe.config
+D:\Universidad\3 Año\Primer Semestre\Proyectos\proyecto de IA\n-Reinas\obj\x86\Debug\n-Reinas.exe
+D:\Universidad\3 Año\Primer Semestre\Proyectos\proyecto de IA\n-Reinas\obj\x86\Debug\n-Reinas.pdb
+D:\Universidad\3 Año\Primer Semestre\Proyectos\proyecto de IA\n-Reinas\bin\Debug\n-Reinas.exe
+D:\Universidad\3 Año\Primer Semestre\Proyectos\proyecto de IA\n-Reinas\bin\Debug\n-Reinas.pdb
+D:\Universidad\3 Año\Primer Semestre\Proyectos\proyecto de IA\n-Reinas\bin\Debug\Genetic Algorithm.dll
+D:\Universidad\3 Año\Primer Semestre\Proyectos\proyecto de IA\n-Reinas\bin\Debug\Genetic Algorithm.pdb
+D:\Universidad\3 Año\Primer Semestre\Proyectos\proyecto de IA\n-Reinas\obj\x86\Debug\ResolveAssemblyReference.cache
+D:\Universidad\3 Año\Primer Semestre\Proyectos\proyecto de IA\n-Reinas\obj\x86\Debug\n_Reinas.Properties.Resources.resources
+D:\Universidad\3 Año\Primer Semestre\Proyectos\proyecto de IA\n-Reinas\obj\x86\Debug\GenerateResource.read.1.tlog
+D:\Universidad\3 Año\Primer Semestre\Proyectos\proyecto de IA\n-Reinas\obj\x86\Debug\GenerateResource.write.1.tlog
+D:\Universidad\3 Año\Primer Semestre\Proyectos\proyecto de IA\n-Reinas\obj\x86\Debug\n_Reinas.FChessBoard.resources
+D:\Universidad\3 Año\Primer Semestre\Proyectos\proyecto de IA\n-Reinas\obj\x86\Debug\n_Reinas.FPrincipal.resources
+D:\Universidad\3 Año\Primer Semestre\Proyectos\proyecto de IA\n-Reinas\obj\x86\Debug\n_Reinas.FAcercaDe.resources

@@ -1,0 +1,7 @@
+bin\Debug\Consola de Prueba.exe
+bin\Debug\Consola de Prueba.pdb
+bin\Debug\MyList.dll
+bin\Debug\MyList.pdb
+obj\Debug\ResolveAssemblyReference.cache
+obj\Debug\Consola de Prueba.exe
+obj\Debug\Consola de Prueba.pdb

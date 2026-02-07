@@ -1,0 +1,21 @@
+D:\Universidad\MyClassLibrary\bin\Debug\MyClassLibrary.dll
+D:\Universidad\MyClassLibrary\bin\Debug\MyClassLibrary.pdb
+D:\Universidad\MyClassLibrary\obj\Debug\ResolveAssemblyReference.cache
+D:\Universidad\MyClassLibrary\obj\Debug\MyClassLibrary.dll
+D:\Universidad\MyClassLibrary\obj\Debug\MyClassLibrary.pdb
+D:\Universidad\proyecto Lena(Completo)\MyClassLibrary\bin\Debug\MyClassLibrary.dll
+D:\Universidad\proyecto Lena(Completo)\MyClassLibrary\bin\Debug\MyClassLibrary.pdb
+D:\Universidad\proyecto Lena(Completo)\MyClassLibrary\obj\Debug\ResolveAssemblyReference.cache
+D:\Universidad\proyecto Lena(Completo)\MyClassLibrary\obj\Debug\MyClassLibrary.dll
+D:\Universidad\proyecto Lena(Completo)\MyClassLibrary\obj\Debug\MyClassLibrary.pdb
+H:\Para discutir hoy\MyClassLibrary\bin\Debug\MyClassLibrary.dll
+H:\Para discutir hoy\MyClassLibrary\bin\Debug\MyClassLibrary.pdb
+H:\Para discutir hoy\MyClassLibrary\obj\Debug\ResolveAssemblyReference.cache
+H:\Para discutir hoy\MyClassLibrary\obj\Debug\MyClassLibrary.dll
+H:\Para discutir hoy\MyClassLibrary\obj\Debug\MyClassLibrary.pdb
+D:\Universidad\Segundo proyecto Lena\Para discutir hoy\MyClassLibrary\obj\Debug\ResolveAssemblyReference.cache
+D:\Universidad\Segundo proyecto Lena\arreglos\Para discutir hoy\MyClassLibrary\bin\Debug\MyClassLibrary.dll
+D:\Universidad\Segundo proyecto Lena\arreglos\Para discutir hoy\MyClassLibrary\bin\Debug\MyClassLibrary.pdb
+D:\Universidad\Segundo proyecto Lena\arreglos\Para discutir hoy\MyClassLibrary\obj\Debug\ResolveAssemblyReference.cache
+D:\Universidad\Segundo proyecto Lena\arreglos\Para discutir hoy\MyClassLibrary\obj\Debug\MyClassLibrary.dll
+D:\Universidad\Segundo proyecto Lena\arreglos\Para discutir hoy\MyClassLibrary\obj\Debug\MyClassLibrary.pdb

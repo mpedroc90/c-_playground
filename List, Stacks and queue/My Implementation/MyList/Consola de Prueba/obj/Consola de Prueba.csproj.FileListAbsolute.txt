@@ -1,0 +1,7 @@
+D:\Universidad\Pedro Carlos\MyList\Consola de Prueba\obj\Debug\Consola de Prueba.exe
+D:\Universidad\Pedro Carlos\MyList\Consola de Prueba\obj\Debug\Consola de Prueba.pdb
+D:\Universidad\Pedro Carlos\MyList\Consola de Prueba\bin\Debug\Consola de Prueba.exe
+D:\Universidad\Pedro Carlos\MyList\Consola de Prueba\bin\Debug\Consola de Prueba.pdb
+D:\Universidad\Pedro Carlos\MyList\Consola de Prueba\bin\Debug\MyList.dll
+D:\Universidad\Pedro Carlos\MyList\Consola de Prueba\bin\Debug\MyList.pdb
+D:\Universidad\Pedro Carlos\MyList\Consola de Prueba\obj\Debug\ResolveAssemblyReference.cache

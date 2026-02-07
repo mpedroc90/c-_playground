@@ -1,0 +1,10 @@
+C:\Users\EfrenAlbert\Desktop\Prueba\Lena\arreglos1\arreglos\Para discutir hoy\MyClassLibrary\bin\Debug\MyClassLibrary.dll
+C:\Users\EfrenAlbert\Desktop\Prueba\Lena\arreglos1\arreglos\Para discutir hoy\MyClassLibrary\bin\Debug\MyClassLibrary.pdb
+C:\Users\EfrenAlbert\Desktop\Prueba\Lena\arreglos1\arreglos\Para discutir hoy\MyClassLibrary\obj\Debug\ResolveAssemblyReference.cache
+C:\Users\EfrenAlbert\Desktop\Prueba\Lena\arreglos1\arreglos\Para discutir hoy\MyClassLibrary\obj\Debug\MyClassLibrary.dll
+C:\Users\EfrenAlbert\Desktop\Prueba\Lena\arreglos1\arreglos\Para discutir hoy\MyClassLibrary\obj\Debug\MyClassLibrary.pdb
+D:\Universidad\Segundo proyecto Lena\12\MyClassLibrary\bin\Debug\MyClassLibrary.dll
+D:\Universidad\Segundo proyecto Lena\12\MyClassLibrary\bin\Debug\MyClassLibrary.pdb
+D:\Universidad\Segundo proyecto Lena\12\MyClassLibrary\obj\Debug\ResolveAssemblyReference.cache
+D:\Universidad\Segundo proyecto Lena\12\MyClassLibrary\obj\Debug\MyClassLibrary.dll
+D:\Universidad\Segundo proyecto Lena\12\MyClassLibrary\obj\Debug\MyClassLibrary.pdb

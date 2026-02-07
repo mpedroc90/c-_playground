@@ -1,0 +1,10 @@
+D:\Universidad\2 Año\Primer Semestre\Estructura de Dato\MyClassLibrary\obj\Debug\ResolveAssemblyReference.cache
+D:\Universidad\2 Año\Primer Semestre\Estructura de Dato\MyClassLibrary\bin\Debug\MyClassLibrary.dll
+D:\Universidad\2 Año\Primer Semestre\Estructura de Dato\MyClassLibrary\bin\Debug\MyClassLibrary.pdb
+D:\Universidad\2 Año\Primer Semestre\Estructura de Dato\MyClassLibrary\obj\Debug\MyClassLibrary.dll
+D:\Universidad\2 Año\Primer Semestre\Estructura de Dato\MyClassLibrary\obj\Debug\MyClassLibrary.pdb
+D:\Universidad\MyClassLibrary\bin\Debug\MyClassLibrary.dll
+D:\Universidad\MyClassLibrary\bin\Debug\MyClassLibrary.pdb
+D:\Universidad\MyClassLibrary\obj\Debug\ResolveAssemblyReference.cache
+D:\Universidad\MyClassLibrary\obj\Debug\MyClassLibrary.dll
+D:\Universidad\MyClassLibrary\obj\Debug\MyClassLibrary.pdb

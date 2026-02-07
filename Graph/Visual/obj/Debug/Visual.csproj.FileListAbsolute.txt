@@ -1,0 +1,15 @@
+E:\Pedro Carlos\Works\C#\Graph\Visual\bin\Debug\Visual.exe.config
+E:\Pedro Carlos\Works\C#\Graph\Visual\bin\Debug\Visual.exe
+E:\Pedro Carlos\Works\C#\Graph\Visual\bin\Debug\Visual.pdb
+E:\Pedro Carlos\Works\C#\Graph\Visual\obj\Debug\Visual.csprojResolveAssemblyReference.cache
+E:\Pedro Carlos\Works\C#\Graph\Visual\obj\Debug\Visual.Properties.Resources.resources
+E:\Pedro Carlos\Works\C#\Graph\Visual\obj\Debug\Visual.csproj.GenerateResource.Cache
+E:\Pedro Carlos\Works\C#\Graph\Visual\obj\Debug\Visual.exe
+E:\Pedro Carlos\Works\C#\Graph\Visual\obj\Debug\Visual.pdb
+E:\Pedro Carlos\Works\C#\Graph\Visual\bin\Debug\Graph.dll
+E:\Pedro Carlos\Works\C#\Graph\Visual\bin\Debug\Graph.pdb
+E:\Pedro Carlos\Works\C#\Graph\Visual\obj\Debug\Visual.LabelNodoForm.resources
+E:\Pedro Carlos\Works\C#\Graph\Visual\obj\Debug\Visual.MainForm.resources
+E:\Pedro Carlos\Works\C#\Graph\Visual\obj\Debug\Visual.LabelAristaForm.resources
+E:\Pedro Carlos\Works\C#\Graph\Visual\obj\Debug\Visual.Form1.resources
+E:\Pedro Carlos\Works\C#\Graph\Visual\obj\Debug\Visual.AboutBox1.resources

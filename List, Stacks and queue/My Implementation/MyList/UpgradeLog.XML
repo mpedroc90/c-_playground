@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type='text/xsl' href='_UpgradeReport_Files/UpgradeReport.xslt'?><UpgradeLog>
+<Properties><Property Name="Solution" Value="MyList">
+</Property><Property Name="Solution File" Value="G:\lo que te copie (lena)\MyList\MyList.sln">
+</Property><Property Name="User Options File" Value="G:\lo que te copie (lena)\MyList\MyList.suo">
+</Property><Property Name="Date" Value="jueves, 29 de septiembre de 2011">
+</Property><Property Name="Time" Value="20:12">
+</Property></Properties><Event ErrorLevel="0" Project="" Source="MyList.sln" Description="File successfully backed up as G:\lo que te copie (lena)\MyList\Backup\MyList.sln">
+</Event><Event ErrorLevel="0" Project="" Source="MyList.suo" Description="File successfully backed up as G:\lo que te copie (lena)\MyList\Backup\MyList.suo">
+</Event><Event ErrorLevel="0" Project="MyList" Source="MyList\MyList.csproj" Description="Project file successfully backed up as G:\lo que te copie (lena)\MyList\Backup\MyList\MyList.csproj">
+</Event><Event ErrorLevel="0" Project="MyList" Source="MyList\DinamicList.cs" Description="File successfully backed up as G:\lo que te copie (lena)\MyList\Backup\MyList\DinamicList.cs">
+</Event><Event ErrorLevel="0" Project="MyList" Source="MyList\MyDobleNode.cs" Description="File successfully backed up as G:\lo que te copie (lena)\MyList\Backup\MyList\MyDobleNode.cs">
+</Event><Event ErrorLevel="0" Project="MyList" Source="MyList\MyDoubleCircularLinkedList.cs" Description="File successfully backed up as G:\lo que te copie (lena)\MyList\Backup\MyList\MyDoubleCircularLinkedList.cs">
+</Event><Event ErrorLevel="0" Project="MyList" Source="MyList\MyDoubleLinkedList.cs" Description="File successfully backed up as G:\lo que te copie (lena)\MyList\Backup\MyList\MyDoubleLinkedList.cs">
+</Event><Event ErrorLevel="0" Project="MyList" Source="MyList\MyFixedList.cs" Description="File successfully backed up as G:\lo que te copie (lena)\MyList\Backup\MyList\MyFixedList.cs">
+</Event><Event ErrorLevel="0" Project="MyList" Source="MyList\MyLinkedList.cs" Description="File successfully backed up as G:\lo que te copie (lena)\MyList\Backup\MyList\MyLinkedList.cs">
+</Event><Event ErrorLevel="0" Project="MyList" Source="MyList\Mylist.cs" Description="File successfully backed up as G:\lo que te copie (lena)\MyList\Backup\MyList\Mylist.cs">
+</Event><Event ErrorLevel="0" Project="MyList" Source="MyList\MyNode.cs" Description="File successfully backed up as G:\lo que te copie (lena)\MyList\Backup\MyList\MyNode.cs">
+</Event><Event ErrorLevel="0" Project="MyList" Source="MyList\MySimpleCircularLinkedList.cs" Description="File successfully backed up as G:\lo que te copie (lena)\MyList\Backup\MyList\MySimpleCircularLinkedList.cs">
+</Event><Event ErrorLevel="0" Project="MyList" Source="MyList\MySimpleLinkedList.cs" Description="File successfully backed up as G:\lo que te copie (lena)\MyList\Backup\MyList\MySimpleLinkedList.cs">
+</Event><Event ErrorLevel="0" Project="MyList" Source="MyList\Properties\AssemblyInfo.cs" Description="File successfully backed up as G:\lo que te copie (lena)\MyList\Backup\MyList\Properties\AssemblyInfo.cs">
+</Event><Event ErrorLevel="0" Project="MyList" Source="MyList\SequentialList.cs" Description="File successfully backed up as G:\lo que te copie (lena)\MyList\Backup\MyList\SequentialList.cs">
+</Event><Event ErrorLevel="0" Project="MyList" Source="MyList\list hierarchy.cd" Description="File successfully backed up as G:\lo que te copie (lena)\MyList\Backup\MyList\list hierarchy.cd">
+</Event><Event ErrorLevel="0" Project="MyList" Source="MyList\MyList.csproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="MyList" Source="MyList\MyList.csproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="WorkWithList" Source="WorkWithList\WorkWithList.csproj" Description="Project file successfully backed up as G:\lo que te copie (lena)\MyList\Backup\WorkWithList\WorkWithList.csproj">
+</Event><Event ErrorLevel="0" Project="WorkWithList" Source="WorkWithList\ChooseGenerics.cs" Description="File successfully backed up as G:\lo que te copie (lena)\MyList\Backup\WorkWithList\ChooseGenerics.cs">
+</Event><Event ErrorLevel="0" Project="WorkWithList" Source="WorkWithList\ChooseGenerics.Designer.cs" Description="File successfully backed up as G:\lo que te copie (lena)\MyList\Backup\WorkWithList\ChooseGenerics.Designer.cs">
+</Event><Event ErrorLevel="0" Project="WorkWithList" Source="WorkWithList\Form1.cs" Description="File successfully backed up as G:\lo que te copie (lena)\MyList\Backup\WorkWithList\Form1.cs">
+</Event><Event ErrorLevel="0" Project="WorkWithList" Source="WorkWithList\Form1.Designer.cs" Description="File successfully backed up as G:\lo que te copie (lena)\MyList\Backup\WorkWithList\Form1.Designer.cs">
+</Event><Event ErrorLevel="0" Project="WorkWithList" Source="WorkWithList\FormFixedList.cs" Description="File successfully backed up as G:\lo que te copie (lena)\MyList\Backup\WorkWithList\FormFixedList.cs">
+</Event><Event ErrorLevel="0" Project="WorkWithList" Source="WorkWithList\FormFixedList.Designer.cs" Description="File successfully backed up as G:\lo que te copie (lena)\MyList\Backup\WorkWithList\FormFixedList.Designer.cs">
+</Event><Event ErrorLevel="0" Project="WorkWithList" Source="WorkWithList\Program.cs" Description="File successfully backed up as G:\lo que te copie (lena)\MyList\Backup\WorkWithList\Program.cs">
+</Event><Event ErrorLevel="0" Project="WorkWithList" Source="WorkWithList\Properties\AssemblyInfo.cs" Description="File successfully backed up as G:\lo que te copie (lena)\MyList\Backup\WorkWithList\Properties\AssemblyInfo.cs">
+</Event><Event ErrorLevel="0" Project="WorkWithList" Source="WorkWithList\Properties\Resources.Designer.cs" Description="File successfully backed up as G:\lo que te copie (lena)\MyList\Backup\WorkWithList\Properties\Resources.Designer.cs">
+</Event><Event ErrorLevel="0" Project="WorkWithList" Source="WorkWithList\Properties\Settings.Designer.cs" Description="File successfully backed up as G:\lo que te copie (lena)\MyList\Backup\WorkWithList\Properties\Settings.Designer.cs">
+</Event><Event ErrorLevel="0" Project="WorkWithList" Source="WorkWithList\Properties\Settings.settings" Description="File successfully backed up as G:\lo que te copie (lena)\MyList\Backup\WorkWithList\Properties\Settings.settings">
+</Event><Event ErrorLevel="0" Project="WorkWithList" Source="WorkWithList\ChooseGenerics.resx" Description="File successfully backed up as G:\lo que te copie (lena)\MyList\Backup\WorkWithList\ChooseGenerics.resx">
+</Event><Event ErrorLevel="0" Project="WorkWithList" Source="WorkWithList\Form1.resx" Description="File successfully backed up as G:\lo que te copie (lena)\MyList\Backup\WorkWithList\Form1.resx">
+</Event><Event ErrorLevel="0" Project="WorkWithList" Source="WorkWithList\FormFixedList.resx" Description="File successfully backed up as G:\lo que te copie (lena)\MyList\Backup\WorkWithList\FormFixedList.resx">
+</Event><Event ErrorLevel="0" Project="WorkWithList" Source="WorkWithList\Properties\Resources.resx" Description="File successfully backed up as G:\lo que te copie (lena)\MyList\Backup\WorkWithList\Properties\Resources.resx">
+</Event><Event ErrorLevel="0" Project="WorkWithList" Source="WorkWithList\WorkWithList.csproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="WorkWithList" Source="WorkWithList\WorkWithList.csproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="Consola de Prueba" Source="Consola de Prueba\Consola de Prueba.csproj" Description="Project file successfully backed up as G:\lo que te copie (lena)\MyList\Backup\Consola de Prueba\Consola de Prueba.csproj">
+</Event><Event ErrorLevel="0" Project="Consola de Prueba" Source="Consola de Prueba\AssemblyInfo.cs" Description="File successfully backed up as G:\lo que te copie (lena)\MyList\Backup\Consola de Prueba\AssemblyInfo.cs">
+</Event><Event ErrorLevel="0" Project="Consola de Prueba" Source="Consola de Prueba\Program.cs" Description="File successfully backed up as G:\lo que te copie (lena)\MyList\Backup\Consola de Prueba\Program.cs">
+</Event><Event ErrorLevel="0" Project="Consola de Prueba" Source="Consola de Prueba\Consola de Prueba.csproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="Consola de Prueba" Source="Consola de Prueba\Consola de Prueba.csproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="MyStack" Source="MyStack\MyStack.csproj" Description="Project file successfully backed up as G:\lo que te copie (lena)\MyList\Backup\MyStack\MyStack.csproj">
+</Event><Event ErrorLevel="0" Project="MyStack" Source="MyStack\IStack.cs" Description="File successfully backed up as G:\lo que te copie (lena)\MyList\Backup\MyStack\IStack.cs">
+</Event><Event ErrorLevel="0" Project="MyStack" Source="MyStack\MyFixedStack.cs" Description="File successfully backed up as G:\lo que te copie (lena)\MyList\Backup\MyStack\MyFixedStack.cs">
+</Event><Event ErrorLevel="0" Project="MyStack" Source="MyStack\MySequentialStack.cs" Description="File successfully backed up as G:\lo que te copie (lena)\MyList\Backup\MyStack\MySequentialStack.cs">
+</Event><Event ErrorLevel="0" Project="MyStack" Source="MyStack\MyStack.cs" Description="File successfully backed up as G:\lo que te copie (lena)\MyList\Backup\MyStack\MyStack.cs">
+</Event><Event ErrorLevel="0" Project="MyStack" Source="MyStack\Properties\AssemblyInfo.cs" Description="File successfully backed up as G:\lo que te copie (lena)\MyList\Backup\MyStack\Properties\AssemblyInfo.cs">
+</Event><Event ErrorLevel="0" Project="MyStack" Source="MyStack\MyStack.csproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="MyStack" Source="MyStack\MyStack.csproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="" Source="MyList.sln" Description="Solution converted successfully">
+</Event><Event ErrorLevel="3" Project="" Source="MyList.sln" Description="Converted">
+</Event><Event ErrorLevel="0" Project="MyList" Source="MyList\MyList.csproj" Description="Scan complete: Upgrade not required for project files.">
+</Event><Event ErrorLevel="0" Project="WorkWithList" Source="WorkWithList\WorkWithList.csproj" Description="Scan complete: Upgrade not required for project files.">
+</Event><Event ErrorLevel="0" Project="Consola de Prueba" Source="Consola de Prueba\Consola de Prueba.csproj" Description="Scan complete: Upgrade not required for project files.">
+</Event><Event ErrorLevel="0" Project="MyStack" Source="MyStack\MyStack.csproj" Description="Scan complete: Upgrade not required for project files.">
+</Event></UpgradeLog>

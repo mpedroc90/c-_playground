@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type='text/xsl' href='_UpgradeReport_Files/UpgradeReport.xslt'?><UpgradeLog>
+<Properties><Property Name="Solution" Value="MyClassLibraryLenaLiz">
+</Property><Property Name="Solution File" Value="D:\Universidad\Segundo proyecto Lena\12\MyClassLibrary\MyClassLibraryLenaLiz.sln">
+</Property><Property Name="User Options File" Value="D:\Universidad\Segundo proyecto Lena\12\MyClassLibrary\MyClassLibraryLenaLiz.suo">
+</Property><Property Name="Date" Value="jueves, 23 de junio de 2011">
+</Property><Property Name="Time" Value="18:16">
+</Property><Property Name="Log Number" Value="2">
+</Property></Properties><Event ErrorLevel="0" Project="" Source="MyClassLibraryLenaLiz.sln" Description="File successfully backed up as D:\Universidad\Segundo proyecto Lena\12\MyClassLibrary\Backup\MyClassLibraryLenaLiz.sln">
+</Event><Event ErrorLevel="0" Project="" Source="MyClassLibraryLenaLiz.suo" Description="File successfully backed up as D:\Universidad\Segundo proyecto Lena\12\MyClassLibrary\Backup\MyClassLibraryLenaLiz.suo">
+</Event><Event ErrorLevel="0" Project="MyClassLibraryLenaLiz" Source="MyClassLibraryLenaLiz.csproj" Description="Project file successfully backed up as D:\Universidad\Segundo proyecto Lena\12\MyClassLibrary\Backup\MyClassLibraryLenaLiz.csproj">
+</Event><Event ErrorLevel="0" Project="MyClassLibraryLenaLiz" Source="Heap\IHeap.cs" Description="File successfully backed up as D:\Universidad\Segundo proyecto Lena\12\MyClassLibrary\Backup\Heap\IHeap.cs">
+</Event><Event ErrorLevel="0" Project="MyClassLibraryLenaLiz" Source="Heap\MyHeap.cs" Description="File successfully backed up as D:\Universidad\Segundo proyecto Lena\12\MyClassLibrary\Backup\Heap\MyHeap.cs">
+</Event><Event ErrorLevel="0" Project="MyClassLibraryLenaLiz" Source="Heap\MySequencialHeap.cs" Description="File successfully backed up as D:\Universidad\Segundo proyecto Lena\12\MyClassLibrary\Backup\Heap\MySequencialHeap.cs">
+</Event><Event ErrorLevel="0" Project="MyClassLibraryLenaLiz" Source="Métodos de Ordenamineto\Sorting.cs" Description="File successfully backed up as D:\Universidad\Segundo proyecto Lena\12\MyClassLibrary\Backup\Métodos de Ordenamineto\Sorting.cs">
+</Event><Event ErrorLevel="0" Project="MyClassLibraryLenaLiz" Source="árboles\IBinaryTree.cs" Description="File successfully backed up as D:\Universidad\Segundo proyecto Lena\12\MyClassLibrary\Backup\árboles\IBinaryTree.cs">
+</Event><Event ErrorLevel="0" Project="MyClassLibraryLenaLiz" Source="árboles\IMyCollections.cs" Description="File successfully backed up as D:\Universidad\Segundo proyecto Lena\12\MyClassLibrary\Backup\árboles\IMyCollections.cs">
+</Event><Event ErrorLevel="0" Project="MyClassLibraryLenaLiz" Source="árboles\INTree.cs" Description="File successfully backed up as D:\Universidad\Segundo proyecto Lena\12\MyClassLibrary\Backup\árboles\INTree.cs">
+</Event><Event ErrorLevel="0" Project="MyClassLibraryLenaLiz" Source="árboles\ITree.cs" Description="File successfully backed up as D:\Universidad\Segundo proyecto Lena\12\MyClassLibrary\Backup\árboles\ITree.cs">
+</Event><Event ErrorLevel="0" Project="MyClassLibraryLenaLiz" Source="árboles\MyBinaryTree.cs" Description="File successfully backed up as D:\Universidad\Segundo proyecto Lena\12\MyClassLibrary\Backup\árboles\MyBinaryTree.cs">
+</Event><Event ErrorLevel="0" Project="MyClassLibraryLenaLiz" Source="árboles\MyNode\MyBinaryTreeNode.cs" Description="File successfully backed up as D:\Universidad\Segundo proyecto Lena\12\MyClassLibrary\Backup\árboles\MyNode\MyBinaryTreeNode.cs">
+</Event><Event ErrorLevel="0" Project="MyClassLibraryLenaLiz" Source="árboles\MyCollection.cs" Description="File successfully backed up as D:\Universidad\Segundo proyecto Lena\12\MyClassLibrary\Backup\árboles\MyCollection.cs">
+</Event><Event ErrorLevel="0" Project="MyClassLibraryLenaLiz" Source="árboles\MyNTree.cs" Description="File successfully backed up as D:\Universidad\Segundo proyecto Lena\12\MyClassLibrary\Backup\árboles\MyNTree.cs">
+</Event><Event ErrorLevel="0" Project="MyClassLibraryLenaLiz" Source="árboles\MyNode\MyNTreeNode.cs" Description="File successfully backed up as D:\Universidad\Segundo proyecto Lena\12\MyClassLibrary\Backup\árboles\MyNode\MyNTreeNode.cs">
+</Event><Event ErrorLevel="0" Project="MyClassLibraryLenaLiz" Source="árboles\MyTree.cs" Description="File successfully backed up as D:\Universidad\Segundo proyecto Lena\12\MyClassLibrary\Backup\árboles\MyTree.cs">
+</Event><Event ErrorLevel="0" Project="MyClassLibraryLenaLiz" Source="Pilas\MyFixedSequentialStack.cs" Description="File successfully backed up as D:\Universidad\Segundo proyecto Lena\12\MyClassLibrary\Backup\Pilas\MyFixedSequentialStack.cs">
+</Event><Event ErrorLevel="0" Project="MyClassLibraryLenaLiz" Source="Listas\MyInfiniteArrayList.cs" Description="File successfully backed up as D:\Universidad\Segundo proyecto Lena\12\MyClassLibrary\Backup\Listas\MyInfiniteArrayList.cs">
+</Event><Event ErrorLevel="0" Project="MyClassLibraryLenaLiz" Source="Listas\MyNode\MyDoubleNode.cs" Description="File successfully backed up as D:\Universidad\Segundo proyecto Lena\12\MyClassLibrary\Backup\Listas\MyNode\MyDoubleNode.cs">
+</Event><Event ErrorLevel="0" Project="MyClassLibraryLenaLiz" Source="Listas\MyCircularLinkedList1.cs" Description="File successfully backed up as D:\Universidad\Segundo proyecto Lena\12\MyClassLibrary\Backup\Listas\MyCircularLinkedList1.cs">
+</Event><Event ErrorLevel="0" Project="MyClassLibraryLenaLiz" Source="Listas\MyDoubleLinkedList.cs" Description="File successfully backed up as D:\Universidad\Segundo proyecto Lena\12\MyClassLibrary\Backup\Listas\MyDoubleLinkedList.cs">
+</Event><Event ErrorLevel="0" Project="MyClassLibraryLenaLiz" Source="Listas\MyDoubleCircularLinkedList.cs" Description="File successfully backed up as D:\Universidad\Segundo proyecto Lena\12\MyClassLibrary\Backup\Listas\MyDoubleCircularLinkedList.cs">
+</Event><Event ErrorLevel="0" Project="MyClassLibraryLenaLiz" Source="Pilas\MyInfiniteSequentialStack.cs" Description="File successfully backed up as D:\Universidad\Segundo proyecto Lena\12\MyClassLibrary\Backup\Pilas\MyInfiniteSequentialStack.cs">
+</Event><Event ErrorLevel="0" Project="MyClassLibraryLenaLiz" Source="Pilas\MyLinkedStack.cs" Description="File successfully backed up as D:\Universidad\Segundo proyecto Lena\12\MyClassLibrary\Backup\Pilas\MyLinkedStack.cs">
+</Event><Event ErrorLevel="0" Project="MyClassLibraryLenaLiz" Source="Colas\MyQueue.cs" Description="File successfully backed up as D:\Universidad\Segundo proyecto Lena\12\MyClassLibrary\Backup\Colas\MyQueue.cs">
+</Event><Event ErrorLevel="0" Project="MyClassLibraryLenaLiz" Source="Colas\MySequentialQueue.cs" Description="File successfully backed up as D:\Universidad\Segundo proyecto Lena\12\MyClassLibrary\Backup\Colas\MySequentialQueue.cs">
+</Event><Event ErrorLevel="0" Project="MyClassLibraryLenaLiz" Source="Colas\MyFixedSequentialQueue.cs" Description="File successfully backed up as D:\Universidad\Segundo proyecto Lena\12\MyClassLibrary\Backup\Colas\MyFixedSequentialQueue.cs">
+</Event><Event ErrorLevel="0" Project="MyClassLibraryLenaLiz" Source="Colas\MyInfiniteSequentialQueue.cs" Description="File successfully backed up as D:\Universidad\Segundo proyecto Lena\12\MyClassLibrary\Backup\Colas\MyInfiniteSequentialQueue.cs">
+</Event><Event ErrorLevel="0" Project="MyClassLibraryLenaLiz" Source="Colas\MyLinkedQueue.cs" Description="File successfully backed up as D:\Universidad\Segundo proyecto Lena\12\MyClassLibrary\Backup\Colas\MyLinkedQueue.cs">
+</Event><Event ErrorLevel="0" Project="MyClassLibraryLenaLiz" Source="Colas\IQueue.cs" Description="File successfully backed up as D:\Universidad\Segundo proyecto Lena\12\MyClassLibrary\Backup\Colas\IQueue.cs">
+</Event><Event ErrorLevel="0" Project="MyClassLibraryLenaLiz" Source="Listas\MyLinkedList.cs" Description="File successfully backed up as D:\Universidad\Segundo proyecto Lena\12\MyClassLibrary\Backup\Listas\MyLinkedList.cs">
+</Event><Event ErrorLevel="0" Project="MyClassLibraryLenaLiz" Source="Pilas\IStack.cs" Description="File successfully backed up as D:\Universidad\Segundo proyecto Lena\12\MyClassLibrary\Backup\Pilas\IStack.cs">
+</Event><Event ErrorLevel="0" Project="MyClassLibraryLenaLiz" Source="Listas\IList.cs" Description="File successfully backed up as D:\Universidad\Segundo proyecto Lena\12\MyClassLibrary\Backup\Listas\IList.cs">
+</Event><Event ErrorLevel="0" Project="MyClassLibraryLenaLiz" Source="Listas\MyFixedArrayList.cs" Description="File successfully backed up as D:\Universidad\Segundo proyecto Lena\12\MyClassLibrary\Backup\Listas\MyFixedArrayList.cs">
+</Event><Event ErrorLevel="0" Project="MyClassLibraryLenaLiz" Source="Listas\MyArrayList.cs" Description="File successfully backed up as D:\Universidad\Segundo proyecto Lena\12\MyClassLibrary\Backup\Listas\MyArrayList.cs">
+</Event><Event ErrorLevel="0" Project="MyClassLibraryLenaLiz" Source="Listas\MyList.cs" Description="File successfully backed up as D:\Universidad\Segundo proyecto Lena\12\MyClassLibrary\Backup\Listas\MyList.cs">
+</Event><Event ErrorLevel="0" Project="MyClassLibraryLenaLiz" Source="Listas\MyNode\MyNode.cs" Description="File successfully backed up as D:\Universidad\Segundo proyecto Lena\12\MyClassLibrary\Backup\Listas\MyNode\MyNode.cs">
+</Event><Event ErrorLevel="0" Project="MyClassLibraryLenaLiz" Source="Pilas\MySequentialStack.cs" Description="File successfully backed up as D:\Universidad\Segundo proyecto Lena\12\MyClassLibrary\Backup\Pilas\MySequentialStack.cs">
+</Event><Event ErrorLevel="0" Project="MyClassLibraryLenaLiz" Source="Listas\MySimpleLinkedList.cs" Description="File successfully backed up as D:\Universidad\Segundo proyecto Lena\12\MyClassLibrary\Backup\Listas\MySimpleLinkedList.cs">
+</Event><Event ErrorLevel="0" Project="MyClassLibraryLenaLiz" Source="Pilas\MyStack.cs" Description="File successfully backed up as D:\Universidad\Segundo proyecto Lena\12\MyClassLibrary\Backup\Pilas\MyStack.cs">
+</Event><Event ErrorLevel="0" Project="MyClassLibraryLenaLiz" Source="Properties\AssemblyInfo.cs" Description="File successfully backed up as D:\Universidad\Segundo proyecto Lena\12\MyClassLibrary\Backup\Properties\AssemblyInfo.cs">
+</Event><Event ErrorLevel="0" Project="MyClassLibraryLenaLiz" Source="Diagrama de clases\JerarquíaClases.cd" Description="File successfully backed up as D:\Universidad\Segundo proyecto Lena\12\MyClassLibrary\Backup\Diagrama de clases\JerarquíaClases.cd">
+</Event><Event ErrorLevel="0" Project="MyClassLibraryLenaLiz" Source="MyClassLibraryLenaLiz.csproj" Description="The project file does not require conversion.">
+</Event><Event ErrorLevel="3" Project="MyClassLibraryLenaLiz" Source="MyClassLibraryLenaLiz.csproj" Description="No Conversion Required">
+</Event><Event ErrorLevel="0" Project="" Source="MyClassLibraryLenaLiz.sln" Description="Solution converted successfully">
+</Event><Event ErrorLevel="3" Project="" Source="MyClassLibraryLenaLiz.sln" Description="Converted">
+</Event></UpgradeLog>

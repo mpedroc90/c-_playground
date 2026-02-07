@@ -1,0 +1,7 @@
+obj\Debug\ResolveAssemblyReference.cache
+bin\Debug\MyStack.dll
+bin\Debug\MyStack.pdb
+bin\Debug\MyList.dll
+bin\Debug\MyList.pdb
+obj\Debug\MyStack.dll
+obj\Debug\MyStack.pdb

@@ -1,0 +1,113 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Font Name="Tahoma" Size="8.25" />
+  <Class Name="MyList.MyList&lt;T&gt;" Collapsed="true">
+    <Position X="4.25" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <FileName>Mylist.cs</FileName>
+      <HashCode>AGJAAEAAAAAAABAQDAAABAQAAAAAAAAICAAAAABQIAA=</HashCode>
+    </TypeIdentifier>
+    <Compartments>
+      <Compartment Name="Methods" Collapsed="true" />
+      <Compartment Name="Fields" Collapsed="true" />
+      <Compartment Name="Properties" Collapsed="true" />
+    </Compartments>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="MyList.SequentialList&lt;T&gt;" Collapsed="true">
+    <Position X="3" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <FileName>SequentialList.cs</FileName>
+      <HashCode>AAAAAAAAAAAAABAACAAAAAAAAAAAACAACAAAAABAIAA=</HashCode>
+    </TypeIdentifier>
+    <Compartments>
+      <Compartment Name="Properties" Collapsed="true" />
+      <Compartment Name="Methods" Collapsed="true" />
+    </Compartments>
+  </Class>
+  <Class Name="MyList.MyFixedList&lt;T&gt;" Collapsed="true">
+    <Position X="1.5" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <FileName>MyFixedList.cs</FileName>
+      <HashCode>AAIAAEAAAAAAAAAAAAAAAABAAABAAAAIAAAAAAAAAAA=</HashCode>
+    </TypeIdentifier>
+    <Compartments>
+      <Compartment Name="Methods" Collapsed="true" />
+    </Compartments>
+    <InheritanceLine Type="MyList.SequentialList&lt;T&gt;" ManuallyRouted="true">
+      <Path>
+        <Point X="3.75" Y="2.13" />
+        <Point X="3.75" Y="2.308" />
+        <Point X="2.25" Y="2.308" />
+        <Point X="2.25" Y="2.5" />
+      </Path>
+    </InheritanceLine>
+  </Class>
+  <Class Name="MyList.MyDinamicList&lt;T&gt;" Collapsed="true">
+    <Position X="3.5" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <FileName>DinamicList.cs</FileName>
+      <HashCode>AAIAAEABAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="MyList.MySimpleLinkedList&lt;T&gt;" Collapsed="true">
+    <Position X="5.75" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <FileName>MySimpleLinkedList.cs</FileName>
+      <HashCode>AAIAAEAAAAAAAAAAAAAAAAAAAAAAAAAACAAAAAAAAAA=</HashCode>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="MyList.MyLinkedList&lt;T&gt;" Collapsed="true">
+    <Position X="6.25" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <FileName>MyLinkedList.cs</FileName>
+      <HashCode>AAAAAAAAAAAAARAACAAAAAAAAAAAAAAAAAACAABAIAA=</HashCode>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="MyList.MyNode&lt;T&gt;" Collapsed="true">
+    <Position X="9.75" Y="1" Width="2" />
+    <TypeIdentifier>
+      <FileName>MyNode.cs</FileName>
+      <HashCode>AgAAAAAAAAAAAAAAAAAAAAAAAAAAABAEAAAQAAIAAAA=</HashCode>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Property Name="MyLinkedList" />
+    </ShowAsAssociation>
+    <Compartments>
+      <Compartment Name="Fields" Collapsed="true" />
+      <Compartment Name="Properties" Collapsed="true" />
+      <Compartment Name="Methods" Collapsed="true" />
+    </Compartments>
+  </Class>
+  <Class Name="MyList.MyDoubleNode&lt;T&gt;" Collapsed="true">
+    <Position X="9.75" Y="4" Width="1.5" />
+    <TypeIdentifier>
+      <FileName>MyDobleNode.cs</FileName>
+      <HashCode>AAIAAAAAAAAAAgAAAAIAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Property Name="MyDoubleLinkedList" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="MyList.MyDoubleCircularLinkedList&lt;T&gt;" Collapsed="true">
+    <Position X="7.75" Y="4.25" Width="1.5" />
+    <TypeIdentifier>
+      <FileName>MyDoubleCircularLinkedList.cs</FileName>
+      <HashCode>AAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAAAAAAAAA=</HashCode>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="MyList.MyDoubleLinkedList&lt;T&gt;" Collapsed="true">
+    <Position X="7.75" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <FileName>MyDoubleLinkedList.cs</FileName>
+      <HashCode>AAIAAEAAAAAAAAAAAAAAAAAAAAAAAAAACAACAAAAAAA=</HashCode>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="MyList.MySimpleCircularLinkedList&lt;T&gt;" Collapsed="true">
+    <Position X="5.75" Y="4.25" Width="1.5" />
+    <TypeIdentifier>
+      <FileName>MySimpleCircularLinkedList.cs</FileName>
+      <HashCode>AAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAAAAAAAAA=</HashCode>
+    </TypeIdentifier>
+  </Class>
+</ClassDiagram>

@@ -1,0 +1,12 @@
+bin\Debug\WorkWithList.exe
+bin\Debug\WorkWithList.pdb
+bin\Debug\MyList.dll
+bin\Debug\MyList.pdb
+obj\Debug\ResolveAssemblyReference.cache
+obj\Debug\WorkWithList.ChooseGenerics.resources
+obj\Debug\WorkWithList.Form1.resources
+obj\Debug\WorkWithList.FormFixedList.resources
+obj\Debug\WorkWithList.Properties.Resources.resources
+obj\Debug\WorkWithList.csproj.GenerateResource.Cache
+obj\Debug\WorkWithList.exe
+obj\Debug\WorkWithList.pdb

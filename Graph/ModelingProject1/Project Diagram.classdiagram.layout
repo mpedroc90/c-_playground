@@ -1,0 +1,52 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<logicalClassDesignerDiagram dslVersion="1.0.0.0" absoluteBounds="0, 0, 12.125, 8.5" name="Project Diagram">
+  <logicalClassDesignerModelMoniker Id="7b567dbe-4996-489a-a7fd-385083300057" />
+  <nestedChildShapes>
+    <commentShape Id="1b3f952c-5596-48d7-8c16-0c0496fb1561" absoluteBounds="9.125, 0.875, 2.75, 1.125" customColor="251, 247, 200">
+      <commentMoniker Id="2a4a9bb2-6e0d-4a2b-b858-1c0af01f0ae2" />
+      <relativeChildShapes />
+    </commentShape>
+    <packageShape Id="20e61344-30b5-41f4-9d38-bd6bb3e290ab" absoluteBounds="0.5, 0.5, 8, 4.875" customColor="255, 249, 230" hideQualifiedName="false">
+      <packageMoniker Id="aede5e63-3950-431b-a166-e5df9dad7160" LastKnownName="Grafo" />
+      <nestedChildShapes>
+        <classShape Id="2555e224-d90a-42ec-a5ad-15e3290d4112" isExpanded="false" absoluteBounds="1, 1.125, 1.5, 0.5" hideQualifiedName="false" increaseHeight="0" customColor="181, 193, 223">
+          <classMoniker Id="fa360839-e68f-4aef-99b2-76bf32dd4eb7" LastKnownName="Arista&lt;T&gt;" />
+          <nestedChildShapes>
+            <AttributeElementListCompartment Id="93c69f8d-9d54-4a49-a46a-316ff7327919" isExpanded="false" absoluteBounds="1.015, 1.5150000000000001, 1.4700000000000002, 0.2011718675494194" name="AttributesCompartment" titleTextColor="Black" itemTextColor="Black" />
+            <OperationElementListCompartment Id="c9052e4b-b9e7-40ca-82ae-2f95528d552d" isExpanded="false" absoluteBounds="1.015, 1.7261718675494193, 1.4700000000000002, 0.2011718675494194" name="OperationsCompartment" titleTextColor="Black" itemTextColor="Black" />
+          </nestedChildShapes>
+        </classShape>
+        <classShape Id="0ebd2adf-9455-4a4c-861c-8872d5307973" isExpanded="false" absoluteBounds="5, 1.125, 1.5, 0.5" hideQualifiedName="false" increaseHeight="0" customColor="181, 193, 223">
+          <classMoniker Id="e75667ec-2ff9-428a-adc7-863ff61a4302" LastKnownName="Nodo&lt;T&gt;" />
+          <nestedChildShapes>
+            <AttributeElementListCompartment Id="40b0fdb7-c5cc-42df-8172-7c9b710fc527" isExpanded="false" absoluteBounds="5.015, 1.5150000000000001, 1.4700000000000002, 0.2011718675494194" name="AttributesCompartment" titleTextColor="Black" itemTextColor="Black" />
+            <OperationElementListCompartment Id="c25899ab-8486-4903-83c8-fdc5ed6227af" absoluteBounds="5.015, 1.7261718675494193, 1.4700000000000002, 0.2011718675494194" name="OperationsCompartment" titleTextColor="Black" itemTextColor="Black" />
+          </nestedChildShapes>
+        </classShape>
+        <classShape Id="e6c90f8b-8c0a-4925-a02e-9588e45677bd" absoluteBounds="3.25, 2.125, 4.5, 3.1445311655600863" hideQualifiedName="false" increaseHeight="0" customColor="181, 193, 223">
+          <classMoniker Id="d9c1f2eb-ddfb-4ca4-aea3-2175ad58410e" LastKnownName="Grafo&lt;T&gt;" />
+          <nestedChildShapes>
+            <AttributeElementListCompartment Id="e2a6bea1-b99a-44b8-868c-1682f24e01ec" absoluteBounds="3.265, 2.515, 4.4700000000000006, 0.52148435761531187" name="AttributesCompartment" titleTextColor="Black" itemTextColor="Black" />
+            <OperationElementListCompartment Id="6f3c4521-bea4-4963-9cac-7b7a76383ac9" absoluteBounds="3.265, 3.046484357615312, 4.4700000000000006, 2.1230468079447746" name="OperationsCompartment" titleTextColor="Black" itemTextColor="Black" />
+          </nestedChildShapes>
+        </classShape>
+      </nestedChildShapes>
+    </packageShape>
+    <associationConnector edgePoints="[(5 : 1.375); (2.5 : 1.375)]" fixedFrom="Algorithm" fixedTo="Algorithm" customColor="113, 111, 110" sourceMultiplicity="2" targetMultiplicity="1">
+      <associationMoniker Id="82d22004-ee8e-410f-a49e-fd4a2f701006" />
+      <relativeChildShapes />
+      <nodes>
+        <classShapeMoniker Id="0ebd2adf-9455-4a4c-861c-8872d5307973" />
+        <classShapeMoniker Id="2555e224-d90a-42ec-a5ad-15e3290d4112" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(1.75 : 1.625); (1.75 : 3.69726558278004); (3.25 : 3.69726558278004)]" fixedFrom="Algorithm" fixedTo="Algorithm" customColor="113, 111, 110" sourceMultiplicity="*" targetMultiplicity="1">
+      <associationMoniker Id="72af21ac-dc7d-4424-8a70-079f24d6d75b" />
+      <relativeChildShapes />
+      <nodes>
+        <classShapeMoniker Id="2555e224-d90a-42ec-a5ad-15e3290d4112" />
+        <classShapeMoniker Id="e6c90f8b-8c0a-4925-a02e-9588e45677bd" />
+      </nodes>
+    </associationConnector>
+  </nestedChildShapes>
+</logicalClassDesignerDiagram>

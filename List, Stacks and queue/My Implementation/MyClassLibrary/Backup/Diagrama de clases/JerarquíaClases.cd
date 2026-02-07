@@ -1,0 +1,306 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Font Name="Tahoma" Size="8.25" />
+  <Class Name="Proyecto.MyFixedSequentialQueue&lt;T&gt;" Collapsed="true">
+    <Position X="6" Y="9.25" Width="1.5" />
+    <TypeIdentifier>
+      <FileName>Colas\MyFixedSequentialQueue.cs</FileName>
+      <HashCode>AAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAA=</HashCode>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Proyecto.MyInfiniteSequentialQueue&lt;T&gt;" Collapsed="true">
+    <Position X="8.25" Y="9" Width="1.5" />
+    <TypeIdentifier>
+      <FileName>Colas\MyInfiniteSequentialQueue.cs</FileName>
+      <HashCode>CAJAAAABAAAAAAAAAAAAAAAAAAAAAAAIAAAAAAgAAAA=</HashCode>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Proyecto.MyQueue&lt;T&gt;" Collapsed="true">
+    <Position X="6.5" Y="4" Width="1.5" />
+    <TypeIdentifier>
+      <FileName>Colas\MyQueue.cs</FileName>
+      <HashCode>AABAAAAAAAAEAAAAAAAAAAAAAAAABAAAAAACAAAQAAA=</HashCode>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="Proyecto.MySequentialQueue&lt;T&gt;" Collapsed="true">
+    <Position X="7.25" Y="7.25" Width="1.5" />
+    <TypeIdentifier>
+      <FileName>Colas\MySequentialQueue.cs</FileName>
+      <HashCode>AABAAAAAAAAEARAABAEABAQAAAAABCAAAAACAABAAgA=</HashCode>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Proyecto.MyLinkedQueue&lt;T&gt;" Collapsed="true">
+    <Position X="5.25" Y="7.25" Width="1.5" />
+    <TypeIdentifier>
+      <FileName>Colas\MyLinkedQueue.cs</FileName>
+      <HashCode>AAJAAAAAAAAEIBAAAAAABAQAAAAABAAAAAACAABAAAA=</HashCode>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Proyecto.MyArrayList&lt;T&gt;" Collapsed="true">
+    <Position X="11.25" Y="6" Width="1.5" />
+    <TypeIdentifier>
+      <FileName>Listas\MyArrayList.cs</FileName>
+      <HashCode>AAAAAAAAAAAAARAACAAABAAAAAAAAABACAACAABAAAA=</HashCode>
+    </TypeIdentifier>
+    <InheritanceLine Type="Proyecto.MyList&lt;T&gt;" FixedFromPoint="true">
+      <Path>
+        <Point X="14.375" Y="4.88" />
+        <Point X="14.375" Y="5.625" />
+        <Point X="12" Y="5.625" />
+        <Point X="12" Y="6" />
+      </Path>
+    </InheritanceLine>
+  </Class>
+  <Class Name="Proyecto.MyCircularLinkedList&lt;T&gt;" Collapsed="true">
+    <Position X="15.25" Y="13.5" Width="1.5" />
+    <TypeIdentifier>
+      <FileName>Listas\MyCircularLinkedList1.cs</FileName>
+      <HashCode>AAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAICAAAAAAAAAA=</HashCode>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Proyecto.MyDoubleCircularLinkedList&lt;T&gt;" Collapsed="true">
+    <Position X="17.5" Y="13.5" Width="1.5" />
+    <TypeIdentifier>
+      <FileName>Listas\MyDoubleCircularLinkedList.cs</FileName>
+      <HashCode>AAIAAEAAAAAAAQAAAAAAAAAAAAAAAAAACAACAAAAAAA=</HashCode>
+    </TypeIdentifier>
+    <Compartments>
+      <Compartment Name="Fields" Collapsed="true" />
+      <Compartment Name="Methods" Collapsed="true" />
+    </Compartments>
+    <InheritanceLine Type="Proyecto.MyDoubleLinkedList&lt;T&gt;" ManuallyRouted="true" FixedFromPoint="true">
+      <Path>
+        <Point X="18.188" Y="12.38" />
+        <Point X="18.188" Y="13.5" />
+        <Point X="18.25" Y="13.5" />
+      </Path>
+    </InheritanceLine>
+  </Class>
+  <Class Name="Proyecto.MyDoubleLinkedList&lt;T&gt;" Collapsed="true">
+    <Position X="17.5" Y="11.75" Width="1.5" />
+    <TypeIdentifier>
+      <FileName>Listas\MyDoubleLinkedList.cs</FileName>
+      <HashCode>AAIAAEAAAAAAAAAACAAAAAAAAAAAAAAICAAAAABQAAA=</HashCode>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Property Name="MyDoubleNode" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="Proyecto.MyInfiniteArrayList&lt;T&gt;" Collapsed="true">
+    <Position X="12.5" Y="11.75" Width="1.5" />
+    <TypeIdentifier>
+      <FileName>Listas\MyInfiniteArrayList.cs</FileName>
+      <HashCode>AQIAAEABAAAAAAAAAAAAAAAAAAAAAAAKAAAAAgAAAAA=</HashCode>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Proyecto.MyList&lt;T&gt;" Collapsed="true">
+    <Position X="14" Y="4.25" Width="1.5" />
+    <TypeIdentifier>
+      <FileName>Listas\MyList.cs</FileName>
+      <HashCode>AEAAAEAAAAAAAAAADAAABAQAAAAAAAAECAACAAAQAAA=</HashCode>
+    </TypeIdentifier>
+    <InheritanceLine Type="Proyecto.MyCollection&lt;T&gt;" FixedToPoint="true">
+      <Path>
+        <Point X="17.5" Y="2.009" />
+        <Point X="17.5" Y="3.375" />
+        <Point X="15.375" Y="3.375" />
+        <Point X="15.375" Y="4.25" />
+      </Path>
+    </InheritanceLine>
+    <Lollipop Orientation="Left" Position="0.1" />
+  </Class>
+  <Class Name="Proyecto.MySimpleLinkedList&lt;T&gt;" Collapsed="true">
+    <Position X="15.25" Y="11.75" Width="1.5" />
+    <TypeIdentifier>
+      <FileName>Listas\MySimpleLinkedList.cs</FileName>
+      <HashCode>AAIAAEAAAAAAAAAACAAAAAAAAAAAAAAACAAAAABAAAA=</HashCode>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Proyecto.MyLinkedList&lt;T&gt;" Collapsed="true">
+    <Position X="13.75" Y="6" Width="1.5" />
+    <TypeIdentifier>
+      <FileName>Listas\MyLinkedList.cs</FileName>
+      <HashCode>AAAAAAAAAAAAABAACgEAAAAAAAAAAAAAAAACAAAAAgA=</HashCode>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Property Name="MyNode" />
+    </ShowAsAssociation>
+    <InheritanceLine Type="Proyecto.MyList&lt;T&gt;" FixedFromPoint="true">
+      <Path>
+        <Point X="14.375" Y="4.88" />
+        <Point X="14.375" Y="5.625" />
+        <Point X="14.5" Y="5.625" />
+        <Point X="14.5" Y="6" />
+      </Path>
+    </InheritanceLine>
+  </Class>
+  <Class Name="Proyecto.MyFixedArrayList&lt;T&gt;" Collapsed="true">
+    <Position X="10" Y="11.75" Width="1.5" />
+    <TypeIdentifier>
+      <FileName>Listas\MyFixedArrayList.cs</FileName>
+      <HashCode>AAIAAEAACAAAAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAA=</HashCode>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Proyecto.MyInfiniteSequentialStack&lt;T&gt;" Collapsed="true">
+    <Position X="26.75" Y="7.5" Width="1.5" />
+    <TypeIdentifier>
+      <FileName>Pilas\MyInfiniteSequentialStack.cs</FileName>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAA=</HashCode>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Proyecto.MyLinkedStack&lt;T&gt;" Collapsed="true">
+    <Position X="24.25" Y="5.5" Width="1.5" />
+    <TypeIdentifier>
+      <FileName>Pilas\MyLinkedStack.cs</FileName>
+      <HashCode>AAIAAAAAAAAEABAAAAAABAAAAACAAAAAAAACAABQAAA=</HashCode>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Proyecto.MySequentialSatck&lt;T&gt;" Collapsed="true">
+    <Position X="27.5" Y="5.5" Width="1.5" />
+    <TypeIdentifier>
+      <FileName>Pilas\MySequentialStack.cs</FileName>
+      <HashCode>AAIIAAAAAAAEABAAAAAABAAAAACAAAAIAAACAABQAAA=</HashCode>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Proyecto.MyStack&lt;T&gt;" Collapsed="true">
+    <Position X="25.75" Y="3.75" Width="1.5" />
+    <TypeIdentifier>
+      <FileName>Pilas\MyStack.cs</FileName>
+      <HashCode>AAAAAAAAAAAEAAAAAAAAAAQAAAGAAAAAAAACAAAACAA=</HashCode>
+    </TypeIdentifier>
+    <InheritanceLine Type="Proyecto.MyCollection&lt;T&gt;" FixedToPoint="true">
+      <Path>
+        <Point X="17.5" Y="2.009" />
+        <Point X="17.5" Y="3.375" />
+        <Point X="26.25" Y="3.375" />
+        <Point X="26.25" Y="3.75" />
+      </Path>
+    </InheritanceLine>
+    <Lollipop Position="0.75" />
+  </Class>
+  <Class Name="Proyecto.MyCollection&lt;T&gt;" Collapsed="true">
+    <Position X="16.75" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <FileName>árboles\MyCollection.cs</FileName>
+      <HashCode>ACJAAAAAAAAAABAQAAAABAQAAAAAAAAIAAAAAABQIAA=</HashCode>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="Proyecto.MyNTree&lt;T&gt;" Collapsed="true">
+    <Position X="18.25" Y="6.25" Width="1.5" />
+    <TypeIdentifier>
+      <FileName>árboles\MyNTree.cs</FileName>
+      <HashCode>AAIAAAAACAAAAIAAAAAAFAAAAAAAAAAACABAAAAAAAA=</HashCode>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Property Name="MyNTreeNode" />
+    </ShowAsAssociation>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="Proyecto.MyBinaryTreeNode&lt;T&gt;" Collapsed="true">
+    <Position X="20.75" Y="8.5" Width="1.5" />
+    <TypeIdentifier>
+      <FileName>árboles\MyNode\MyBinaryTreeNode.cs</FileName>
+      <HashCode>AAAAAAAAAAEAAAABAAAAAAAAAAAAAACAAAAAgAAAAAA=</HashCode>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Proyecto.MyNTreeNode&lt;T&gt;" Collapsed="true">
+    <Position X="18" Y="8.5" Width="1.5" />
+    <TypeIdentifier>
+      <FileName>árboles\MyNode\MyNTreeNode.cs</FileName>
+      <HashCode>AAAAAAAAAAAAAIAAAACAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Proyecto.MyBinaryTree&lt;T&gt;">
+    <Position X="20.5" Y="6.25" Width="1.5" />
+    <TypeIdentifier>
+      <FileName>árboles\MyBinaryTree.cs</FileName>
+      <HashCode>AAIAAAACAAAAAIABAAAAFAAAAAIAAAAAAAAAgAAAAAA=</HashCode>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="Proyecto.MyTree&lt;T&gt;">
+    <Position X="19.5" Y="4.25" Width="1.5" />
+    <TypeIdentifier>
+      <FileName>árboles\MyTree.cs</FileName>
+      <HashCode>AABACAAAAAAAAJAAAEAAEAQAAABIABAAQAAAAABQAAA=</HashCode>
+    </TypeIdentifier>
+    <Compartments>
+      <Compartment Name="Fields" Collapsed="true" />
+      <Compartment Name="Properties" Collapsed="true" />
+      <Compartment Name="Methods" Collapsed="true" />
+    </Compartments>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="Proyecto.MyFixedSequentialStack&lt;T&gt;" Collapsed="true">
+    <Position X="29" Y="7.5" Width="1.5" />
+    <TypeIdentifier>
+      <FileName>Pilas\MyFixedSequentialStack.cs</FileName>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Proyecto.MyDoubleNode&lt;T&gt;" Collapsed="true">
+    <Position X="20.25" Y="11.75" Width="1.5" />
+    <TypeIdentifier>
+      <FileName>Listas\MyNode\MyDoubleNode.cs</FileName>
+      <HashCode>AAAAAAAAACAAAgAAAAIAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Proyecto.MyNode&lt;T&gt;" Collapsed="true">
+    <Position X="20.25" Y="10" Width="1.5" />
+    <TypeIdentifier>
+      <FileName>Listas\MyNode\MyNode.cs</FileName>
+      <HashCode>AgAAAAAAAAAAAAAAAAAAAAAAAAAAABAEAAAQAAIAAAA=</HashCode>
+    </TypeIdentifier>
+  </Class>
+  <Interface Name="Proyecto.IQueue&lt;T&gt;" Collapsed="true">
+    <Position X="2.75" Y="0.75" Width="1.5" />
+    <TypeIdentifier>
+      <FileName>Colas\IQueue.cs</FileName>
+      <HashCode>AABAAAAAAAAEAAAAAAAAAAAAAAAABAAIAAAAAAAAAAA=</HashCode>
+    </TypeIdentifier>
+  </Interface>
+  <Interface Name="Proyecto.IList&lt;T&gt;" Collapsed="true">
+    <Position X="3.25" Y="2.25" Width="1.5" />
+    <TypeIdentifier>
+      <FileName>Listas\IList.cs</FileName>
+      <HashCode>AEBAAEAAAAAAAAAACAAAAAAAAAAAAAAICAAAAAAAAAA=</HashCode>
+    </TypeIdentifier>
+  </Interface>
+  <Interface Name="Proyecto.IStack&lt;T&gt;" Collapsed="true">
+    <Position X="42.75" Y="17" Width="1.5" />
+    <TypeIdentifier>
+      <FileName>Pilas\IStack.cs</FileName>
+      <HashCode>AABAAAAAAAAEAAAAAAAAAAAAAACAAAAIAAAAAAAACAA=</HashCode>
+    </TypeIdentifier>
+  </Interface>
+  <Interface Name="Proyecto.IBinaryTree&lt;T&gt;" Collapsed="true">
+    <Position X="33.5" Y="7.25" Width="1.5" />
+    <TypeIdentifier>
+      <FileName>árboles\IBinaryTree.cs</FileName>
+      <HashCode>AAAAAAACAAAAAAABAAAAAAAAAAAAAAAAAAAAgAAAAAA=</HashCode>
+    </TypeIdentifier>
+  </Interface>
+  <Interface Name="Proyecto.IMyCollections&lt;T&gt;" Collapsed="true">
+    <Position X="36" Y="7.5" Width="1.5" />
+    <TypeIdentifier>
+      <FileName>árboles\IMyCollections.cs</FileName>
+      <HashCode>AABAAAAAAAAAAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAA=</HashCode>
+    </TypeIdentifier>
+  </Interface>
+  <Interface Name="Proyecto.ITree&lt;T&gt;" Collapsed="true">
+    <Position X="36" Y="4.75" Width="1.5" />
+    <TypeIdentifier>
+      <FileName>árboles\ITree.cs</FileName>
+      <HashCode>AAAACAAAAAAAAIAAAEAAEAAAAAAIABAAAAAAAAAAAAA=</HashCode>
+    </TypeIdentifier>
+  </Interface>
+  <Interface Name="Proyecto.INTree&lt;T&gt;" Collapsed="true">
+    <Position X="39" Y="7.25" Width="1.5" />
+    <TypeIdentifier>
+      <FileName>árboles\INTree.cs</FileName>
+      <HashCode>AAAAAAAACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+    </TypeIdentifier>
+  </Interface>
+</ClassDiagram>

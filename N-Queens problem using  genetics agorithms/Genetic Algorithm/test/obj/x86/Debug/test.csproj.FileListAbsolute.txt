@@ -1,0 +1,14 @@
+I:\Projects\Algorithm Genetics (n-Damas)\Genetic Algorithm\test\bin\Debug\test.exe
+I:\Projects\Algorithm Genetics (n-Damas)\Genetic Algorithm\test\bin\Debug\test.pdb
+I:\Projects\Algorithm Genetics (n-Damas)\Genetic Algorithm\test\obj\x86\Debug\ResolveAssemblyReference.cache
+I:\Projects\Algorithm Genetics (n-Damas)\Genetic Algorithm\test\obj\x86\Debug\test.exe
+I:\Projects\Algorithm Genetics (n-Damas)\Genetic Algorithm\test\obj\x86\Debug\test.pdb
+I:\Projects\Algorithm Genetics (n-Damas)\Genetic Algorithm\test\bin\Debug\Genetic Algorithm.dll
+I:\Projects\Algorithm Genetics (n-Damas)\Genetic Algorithm\test\bin\Debug\Genetic Algorithm.pdb
+G:\Projects\Algorithm Genetics (n-Damas)\Genetic Algorithm\test\obj\x86\Debug\test.exe
+G:\Projects\Algorithm Genetics (n-Damas)\Genetic Algorithm\test\obj\x86\Debug\test.pdb
+G:\Projects\Algorithm Genetics (n-Damas)\Genetic Algorithm\test\bin\Debug\test.exe
+G:\Projects\Algorithm Genetics (n-Damas)\Genetic Algorithm\test\bin\Debug\test.pdb
+G:\Projects\Algorithm Genetics (n-Damas)\Genetic Algorithm\test\bin\Debug\Genetic Algorithm.dll
+G:\Projects\Algorithm Genetics (n-Damas)\Genetic Algorithm\test\bin\Debug\Genetic Algorithm.pdb
+G:\Projects\Algorithm Genetics (n-Damas)\Genetic Algorithm\test\obj\x86\Debug\ResolveAssemblyReference.cache

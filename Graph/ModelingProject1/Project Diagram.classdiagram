@@ -1,0 +1,322 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<logicalClassDesignerModel xmlns:dm0="http://schemas.microsoft.com/VisualStudio/2008/DslTools/Core" xmlns:dm1="http://schemas.microsoft.com/dsltools/Kernel" xmlns:dm2="http://schemas.microsoft.com/dsltools/Component" xmlns:dm3="http://schemas.microsoft.com/dsltools/UseCase" xmlns:dm4="http://schemas.microsoft.com/dsltools/Activity" xmlns:dm5="http://schemas.microsoft.com/dsltools/Interaction" xmlns:dm6="http://schemas.microsoft.com/dsltools/UmlModelLibrary" xmlns:dm7="http://schemas.microsoft.com/dsltools/UmlDiagrams" xmlns:dm8="http://schemas.microsoft.com/dsltools/ModelStore" dslVersion="1.0.0.0" Id="7b567dbe-4996-489a-a7fd-385083300057" name="Project Diagram" linkedPackageId="b8229b09-17c3-4602-86d0-0c4da2242bdf" xmlns="http://schemas.microsoft.com/dsltools/LogicalClassDesigner">
+  <ownedCommentsInternal>
+    <comment Id="2a4a9bb2-6e0d-4a2b-b858-1c0af01f0ae2">
+      <elementDefinition Id="ee8e2d41-afe8-409b-ac5e-7ae667add9f1" />
+      <body>Todos attributos protegidos de la clase Arista&lt;T&gt; y Nodo&lt;T&gt; tiene porpiedades publicas virtuales</body>
+    </comment>
+  </ownedCommentsInternal>
+  <packagedElements>
+    <logicalClassDesignerModelHasPackages>
+      <package Id="aede5e63-3950-431b-a166-e5df9dad7160" name="Grafo">
+        <elementDefinition Id="275e70eb-1d92-4776-83e8-e4fd0dfa7fb7" />
+        <packagedElements>
+          <packageHasNamedElement>
+            <class Id="fa360839-e68f-4aef-99b2-76bf32dd4eb7" name="Arista&lt;T&gt;" isAbstract="false" isLeaf="false" isActiveClass="false">
+              <elementDefinition Id="5197fe01-abe9-4b65-86dc-a6b0da812fe0" />
+              <targetEnds>
+                <association Id="72af21ac-dc7d-4424-8a70-079f24d6d75b" isDerived="false" sourceEndRoleName="Arista&lt;T&gt;" targetEndRoleName="Grafo&lt;T&gt;" isLeaf="false" isAbstract="false">
+                  <classMoniker Id="d9c1f2eb-ddfb-4ca4-aea3-2175ad58410e" LastKnownName="Grafo&lt;T&gt;" />
+                  <relationshipOwnedElementsInternal>
+                    <associationHasOwnedEnds>
+                      <memberEnd Id="b2e70b9f-d8d8-40fb-9d5d-c7d7058f0478" name="Arista&lt;T&gt;" isLeaf="false" isStatic="false" isReadOnly="false" isDerived="false" isDerivedUnion="false" aggregation="Shared" isComposite="false" isNavigableOwned="false">
+                        <lowerValueInternal>
+                          <literalString Id="50b44ac1-06f8-465c-8570-f92719633732" name="Lower" value="*">
+                            <elementDefinition Id="63f73ed0-8abf-4115-8562-18c04a0f891d" />
+                          </literalString>
+                        </lowerValueInternal>
+                        <upperValueInternal>
+                          <literalString Id="9cab0001-21c6-4037-baaa-356d03faa85d" name="Upper" value="*">
+                            <elementDefinition Id="cf87fdb6-9da8-44fc-a929-187f9cf5f8ae" />
+                          </literalString>
+                        </upperValueInternal>
+                        <elementDefinition Id="5359081f-4405-4e1a-b720-801f5e88b482" />
+                      </memberEnd>
+                    </associationHasOwnedEnds>
+                    <associationHasOwnedEnds>
+                      <memberEnd Id="78126a63-369c-40f0-81fc-b0f817ebecbb" name="Grafo&lt;T&gt;" isLeaf="false" isStatic="false" isReadOnly="false" isDerived="false" isDerivedUnion="false" aggregation="None" isComposite="false">
+                        <elementDefinition Id="84d56347-5e05-44e1-9898-0e6262ee1e4d" />
+                      </memberEnd>
+                    </associationHasOwnedEnds>
+                  </relationshipOwnedElementsInternal>
+                  <elementDefinition Id="7498134b-8c0e-4c09-8965-80b82375fb88" />
+                </association>
+              </targetEnds>
+              <ownedAttributesInternal>
+                <property Id="5c1145cd-6c81-4d57-bedd-06abb6958d70" name="nodoEntrada" visibility="Protected" isLeaf="false" isStatic="false" isReadOnly="false" isUnique="false" isDerived="false" isDerivedUnion="false" aggregation="None" isComposite="false">
+                  <elementDefinition Id="f0941cc6-d040-4670-826e-5a24ee86b2c0" />
+                </property>
+                <property Id="8f01a744-28d7-456f-bd3c-c6abaaa39374" name="nodoSalida" visibility="Protected" isLeaf="false" isStatic="false" isReadOnly="false" isUnique="false" isDerived="false" isDerivedUnion="false" aggregation="None" isComposite="false">
+                  <elementDefinition Id="f2aa49b2-5075-4811-b4b0-b601494160d8" />
+                </property>
+                <property Id="caf33851-130d-45b3-846b-e00c64bce8c1" name="costo" visibility="Protected" isLeaf="false" isStatic="false" isReadOnly="false" isUnique="false" isDerived="false" isDerivedUnion="false" aggregation="None" isComposite="false">
+                  <elementDefinition Id="06542523-3412-4031-ae6b-97daf9ace91a" />
+                </property>
+              </ownedAttributesInternal>
+              <ownedOperationsInternal>
+                <operation Id="35907360-1007-46c1-8799-03dfe5b84974" name="CompareTo" isLeaf="false" isStatic="false" isAbstract="false" concurrency="Sequential" isQuery="false">
+                  <elementDefinition Id="a76ed9fb-449b-4857-9171-7525015bf9a0" />
+                  <ownedParameters>
+                    <operationHasOwnedParameters>
+                      <parameter Id="4b54ef2b-a0dc-40c4-af78-b75149f7a39a" name="Arista&lt;T&gt; obj" direction="In" isUnique="false">
+                        <elementDefinition Id="d158a558-8e15-4172-b5cc-04d717b10634" />
+                      </parameter>
+                    </operationHasOwnedParameters>
+                  </ownedParameters>
+                </operation>
+              </ownedOperationsInternal>
+            </class>
+          </packageHasNamedElement>
+          <packageHasNamedElement>
+            <class Id="e75667ec-2ff9-428a-adc7-863ff61a4302" name="Nodo&lt;T&gt;" isAbstract="false" isLeaf="false" isActiveClass="false">
+              <elementDefinition Id="6053ce17-cf33-4f06-bbdd-7daf87db561e" />
+              <targetEnds>
+                <association Id="82d22004-ee8e-410f-a49e-fd4a2f701006" isDerived="false" sourceEndRoleName="Nodo&lt;T&gt;" targetEndRoleName="Arista&lt;T&gt;" isLeaf="false" isAbstract="false">
+                  <classMoniker Id="fa360839-e68f-4aef-99b2-76bf32dd4eb7" LastKnownName="Arista&lt;T&gt;" />
+                  <relationshipOwnedElementsInternal>
+                    <associationHasOwnedEnds>
+                      <memberEnd Id="d3456d41-50c7-4856-bfe4-3b83db27acdb" name="Nodo&lt;T&gt;" isLeaf="false" isStatic="false" isReadOnly="false" isDerived="false" isDerivedUnion="false" aggregation="Composite" isComposite="false" isNavigableOwned="false">
+                        <lowerValueInternal>
+                          <literalString Id="f8b567ff-b692-48d0-87c7-b632010001c6" name="Lower" value="2">
+                            <elementDefinition Id="b807a398-c206-469d-90ac-75a73d00c7ba" />
+                          </literalString>
+                        </lowerValueInternal>
+                        <upperValueInternal>
+                          <literalString Id="063a025a-bceb-40fe-919e-a9b24d2e190d" name="Upper" value="2">
+                            <elementDefinition Id="d732c2e2-1376-4968-a14d-626f75bb7a8d" />
+                          </literalString>
+                        </upperValueInternal>
+                        <elementDefinition Id="d302bd90-4d1b-4a1d-b0a2-3be2be2bf539" />
+                      </memberEnd>
+                    </associationHasOwnedEnds>
+                    <associationHasOwnedEnds>
+                      <memberEnd Id="29ac995d-117e-443d-b96f-aa97a53b133f" name="Arista&lt;T&gt;" isLeaf="false" isStatic="false" isReadOnly="false" isDerived="false" isDerivedUnion="false" aggregation="None" isComposite="true">
+                        <elementDefinition Id="daa54a81-3b27-4112-a09a-378bdde011fb" />
+                      </memberEnd>
+                    </associationHasOwnedEnds>
+                  </relationshipOwnedElementsInternal>
+                  <elementDefinition Id="0227eb9d-8be9-47ef-9c66-f68278aaa3f8" />
+                </association>
+              </targetEnds>
+              <ownedAttributesInternal>
+                <property Id="db122d06-2e8e-4ee9-b1c2-1f4f800758e8" name="valor" visibility="Protected" isLeaf="false" isStatic="false" isReadOnly="false" isUnique="false" isDerived="false" isDerivedUnion="false" aggregation="None" isComposite="false">
+                  <elementDefinition Id="36c5d2b6-8da4-4d7f-908b-b8f1c77350ed" />
+                </property>
+              </ownedAttributesInternal>
+            </class>
+          </packageHasNamedElement>
+          <packageHasNamedElement>
+            <class Id="d9c1f2eb-ddfb-4ca4-aea3-2175ad58410e" name="Grafo&lt;T&gt;" isAbstract="false" isLeaf="false" isActiveClass="false">
+              <elementDefinition Id="99fd76e7-94c7-456c-b9cf-a7df1feed849" />
+              <ownedAttributesInternal>
+                <property Id="957dd768-74fc-40f9-b8fb-0061c8480d02" name="MatrizAdyacencia" isLeaf="false" isStatic="false" isReadOnly="false" isUnique="false" isDerived="false" isDerivedUnion="false" aggregation="None" isComposite="false">
+                  <elementDefinition Id="0217c23c-229f-4c2c-ba7a-5b8448b3f6c9" />
+                  <type_NamedElement>
+                    <referencedTypeMoniker Id="a0a1f487-1057-4aea-8045-a96b3e806ba2" LastKnownName="Dictionary&lt;KeyPairValue&lt;Nodo&lt;t&gt;,Nodo&lt;T&gt;&gt;,Arista&lt;T&gt;&gt;" />
+                  </type_NamedElement>
+                </property>
+                <property Id="cc873abc-3668-4ebf-9383-5982de77cafd" name="ListaAdyacencia" isLeaf="false" isStatic="false" isReadOnly="false" isUnique="false" isDerived="false" isDerivedUnion="false" aggregation="None" isComposite="false">
+                  <elementDefinition Id="866753d0-9b81-4657-8e0f-0fc093556632" />
+                  <type_NamedElement>
+                    <referencedTypeMoniker Id="7e187e5b-1b80-453d-ab0b-75fd28ff70f0" LastKnownName="Dictionary&lt;Node&lt;T&gt;,List&lt;Arista&lt;T&gt;&gt;&gt;" />
+                  </type_NamedElement>
+                </property>
+              </ownedAttributesInternal>
+              <ownedOperationsInternal>
+                <operation Id="c34c527f-8b40-4de1-9e59-124740d1c922" name="AristaColeccion" isLeaf="false" isStatic="false" isAbstract="false" concurrency="Sequential" isQuery="false">
+                  <elementDefinition Id="ea2e9cac-e637-4e98-b9f3-b4542672db14" />
+                  <ownedParameters>
+                    <operationHasOwnedParameters>
+                      <parameter Id="aff8c06b-a42d-4f35-bac2-68ffae014866" direction="Return" isUnique="false">
+                        <elementDefinition Id="3fc22979-071e-45f7-8ce1-d2e0ca052da0" />
+                        <type_NamedElement>
+                          <referencedTypeMoniker Id="7359b0c0-0319-4aac-b1cc-a0a3d2968453" LastKnownName="List&lt;Arista&lt;T&gt;&gt;" />
+                        </type_NamedElement>
+                      </parameter>
+                    </operationHasOwnedParameters>
+                  </ownedParameters>
+                </operation>
+                <operation Id="182ba567-2b5e-4f60-a09a-35d295521b47" name="CantidadArista" isLeaf="false" isStatic="false" isAbstract="false" concurrency="Sequential" isQuery="false">
+                  <elementDefinition Id="63db5266-10cf-4aba-9f6c-a6e186112d3b" />
+                  <ownedParameters>
+                    <operationHasOwnedParameters>
+                      <parameter Id="b20aa09c-9f49-4b87-a384-4a7f41d90462" direction="Return" isUnique="false">
+                        <elementDefinition Id="cd3a1010-c9a0-4727-b34d-c553e7df2485" />
+                        <type_NamedElement>
+                          <referencedTypeMoniker Id="27b3ffc7-4546-4cc3-a0d4-d5009b25de7b" LastKnownName="int" />
+                        </type_NamedElement>
+                      </parameter>
+                    </operationHasOwnedParameters>
+                  </ownedParameters>
+                </operation>
+                <operation Id="b68b23ec-be04-482c-a3d0-af237e8fe7f9" name="CantidaNodo" isLeaf="false" isStatic="false" isAbstract="false" concurrency="Sequential" isQuery="false">
+                  <elementDefinition Id="7de041f4-4239-409c-b8cd-9ce0ed5db735" />
+                  <ownedParameters>
+                    <operationHasOwnedParameters>
+                      <parameter Id="aaf8be3d-48a5-489b-a66c-e6624fa86b57" direction="Return" isUnique="false">
+                        <elementDefinition Id="b858cc23-131e-4687-bb8f-d4aa882c3563" />
+                        <type_NamedElement>
+                          <referencedTypeMoniker Id="27b3ffc7-4546-4cc3-a0d4-d5009b25de7b" LastKnownName="int" />
+                        </type_NamedElement>
+                      </parameter>
+                    </operationHasOwnedParameters>
+                  </ownedParameters>
+                </operation>
+                <operation Id="863348cd-e7f7-41a5-bd9e-d513e835b140" name="NodosCollecion" isLeaf="false" isStatic="false" isAbstract="false" concurrency="Sequential" isQuery="false">
+                  <elementDefinition Id="ba9ae2c8-e557-490f-b6bb-94c373ce0a19" />
+                  <ownedParameters>
+                    <operationHasOwnedParameters>
+                      <parameter Id="dfbd2e1b-3417-4b44-abd5-e1bdc535a62d" direction="Return" isUnique="false">
+                        <elementDefinition Id="960bdea7-2f8b-466d-87c9-dcbb0cac3810" />
+                        <type_NamedElement>
+                          <referencedTypeMoniker Id="94065c2a-1639-48bd-bf7d-497f53a3b15f" LastKnownName="List&lt;Nodo&lt;T&gt;&gt;" />
+                        </type_NamedElement>
+                      </parameter>
+                    </operationHasOwnedParameters>
+                  </ownedParameters>
+                </operation>
+                <operation Id="d73bb241-59c5-4070-934e-49db7c80a6d9" name="Transpuesta" isLeaf="false" isStatic="false" isAbstract="false" concurrency="Sequential" isQuery="false">
+                  <elementDefinition Id="92c9d920-7b87-4a3c-a7fc-25bf87045b03" />
+                  <ownedParameters>
+                    <operationHasOwnedParameters>
+                      <parameter Id="3f815d64-abee-402e-b4af-14ea845bc709" direction="Return" isUnique="false">
+                        <elementDefinition Id="4d40f9b2-9f20-4ff4-a804-38480698b0ee" />
+                        <type_NamedElement>
+                          <referencedTypeMoniker Id="7287cd8d-587a-4e9f-aef6-841d196c3b33" LastKnownName="Graph&lt;T&gt;" />
+                        </type_NamedElement>
+                      </parameter>
+                    </operationHasOwnedParameters>
+                  </ownedParameters>
+                </operation>
+                <operation Id="4820f987-ee4a-41a1-8d87-8f78d211298d" name="Vacio" isLeaf="false" isStatic="false" isAbstract="false" concurrency="Sequential" isQuery="false">
+                  <elementDefinition Id="dc26d1d5-63a4-4261-baac-8b8a959ef84c" />
+                  <ownedParameters>
+                    <operationHasOwnedParameters>
+                      <parameter Id="f8800071-64d4-45e2-9e44-38f17faeffa1" direction="Return" isUnique="false">
+                        <elementDefinition Id="e28c2ccc-35f8-45d7-a402-5abe8b9b1eb2" />
+                        <type_NamedElement>
+                          <referencedTypeMoniker Id="ee0aedd2-cc4a-4e6f-8931-8f77bc007f43" LastKnownName="bool" />
+                        </type_NamedElement>
+                      </parameter>
+                    </operationHasOwnedParameters>
+                  </ownedParameters>
+                </operation>
+                <operation Id="cbc83b82-3e23-434e-9e6a-2feefc4ffcbf" name="AdicionarArista" isLeaf="false" isStatic="false" isAbstract="false" concurrency="Sequential" isQuery="false">
+                  <elementDefinition Id="a3d058aa-c1f6-4ac1-a44e-e9328dab3627" />
+                  <ownedParameters>
+                    <operationHasOwnedParameters>
+                      <parameter Id="dc05b64f-9d72-49aa-8849-d6b8c83a9ee1" name="Nodo&lt;T&gt; salida" direction="In" isUnique="false">
+                        <elementDefinition Id="fc75b940-6b43-41b8-a91e-0f7cae41254e" />
+                      </parameter>
+                    </operationHasOwnedParameters>
+                    <operationHasOwnedParameters>
+                      <parameter Id="f0628874-462d-4ab2-bbef-bb4aefad505a" name="Nodo&lt;T&gt; Entrada" direction="In" isUnique="false">
+                        <elementDefinition Id="f9377b34-6fc1-457f-96b9-26c2e5412207" />
+                      </parameter>
+                    </operationHasOwnedParameters>
+                    <operationHasOwnedParameters>
+                      <parameter Id="1ea49c06-c19b-46e7-8f60-6600d8dc431f" name="double cost" direction="In" isUnique="false">
+                        <elementDefinition Id="1c646360-ab9a-4ed8-bf74-58d1f5cb8c1c" />
+                      </parameter>
+                    </operationHasOwnedParameters>
+                  </ownedParameters>
+                </operation>
+                <operation Id="b9a1fc30-aac3-45b6-92d5-94fab3ff39ea" name="AdicionarNodo" isLeaf="false" isStatic="false" isAbstract="false" concurrency="Sequential" isQuery="false">
+                  <elementDefinition Id="d28cf412-b586-4434-8f77-575e6cbd4b3f" />
+                  <ownedParameters>
+                    <operationHasOwnedParameters>
+                      <parameter Id="cb94e725-e976-40c4-92f6-bb3b65b590a2" name="Nodo&lt;T&gt; nodo" direction="In" isUnique="false">
+                        <elementDefinition Id="58cd716b-c173-4188-b4f7-909bedbb6afb" />
+                      </parameter>
+                    </operationHasOwnedParameters>
+                  </ownedParameters>
+                </operation>
+                <operation Id="bf252baa-82ee-4272-924a-0e79cd35a68d" name="EliminarArista" isLeaf="false" isStatic="false" isAbstract="false" concurrency="Sequential" isQuery="false">
+                  <elementDefinition Id="039b13eb-b684-493f-8c5d-b21c2093514a" />
+                  <ownedParameters>
+                    <operationHasOwnedParameters>
+                      <parameter Id="e5665dc2-f693-4e60-8734-3306021651d7" name="Nodo&lt;T&gt; salida" direction="In" isUnique="false">
+                        <elementDefinition Id="cf993097-247d-4e16-b4a8-cee98d48774a" />
+                      </parameter>
+                    </operationHasOwnedParameters>
+                    <operationHasOwnedParameters>
+                      <parameter Id="95fca988-c225-4ad0-a951-da89397fdd6e" name="Nodo&lt;T&gt; Entrada" direction="In" isUnique="false">
+                        <elementDefinition Id="0e70e593-92f7-4e9f-a015-8df135d2d9e7" />
+                      </parameter>
+                    </operationHasOwnedParameters>
+                    <operationHasOwnedParameters>
+                      <parameter Id="bcc52648-d8db-47c1-9073-4ba0d3ff7379" name="double cost" direction="In" isUnique="false">
+                        <elementDefinition Id="7c6ecba9-8a09-4645-9e92-73c13ced35c5" />
+                      </parameter>
+                    </operationHasOwnedParameters>
+                  </ownedParameters>
+                </operation>
+                <operation Id="1dfd292c-7727-4e49-8050-82c683aff846" name="ExisteArista" isLeaf="false" isStatic="false" isAbstract="false" concurrency="Sequential" isQuery="false">
+                  <elementDefinition Id="a889fd71-e25e-456d-b37d-1c0d1629d0d7" />
+                </operation>
+                <operation Id="0f0a018c-2247-4259-9459-92c64bc83540" name="ExisteNodo" isLeaf="false" isStatic="false" isAbstract="false" concurrency="Sequential" isQuery="false">
+                  <elementDefinition Id="8586d0b9-5868-40d1-bd70-4a6bb5d08f04" />
+                </operation>
+                <operation Id="c5b98a77-4b27-41d3-8ea3-ef8ec74ad5f3" name="Limpiar" isLeaf="false" isStatic="false" isAbstract="false" concurrency="Sequential" isQuery="false">
+                  <elementDefinition Id="ac826893-2bf4-4e25-80f9-349427fba85e" />
+                </operation>
+              </ownedOperationsInternal>
+            </class>
+          </packageHasNamedElement>
+        </packagedElements>
+      </package>
+    </logicalClassDesignerModelHasPackages>
+    <packageHasNamedElement>
+      <referencedType Id="a0a1f487-1057-4aea-8045-a96b3e806ba2" name="Dictionary&lt;KeyPairValue&lt;Nodo&lt;t&gt;,Nodo&lt;T&gt;&gt;,Arista&lt;T&gt;&gt;" isAbstract="false" isLeaf="false" cachedFullName="Dictionary&lt;KeyPairValue&lt;Nodo&lt;t&gt;,Nodo&lt;T&gt;&gt;,Arista&lt;T&gt;&gt;">
+        <elementDefinition Id="98f00577-83a6-45b4-9d06-a11a552a3115" />
+      </referencedType>
+    </packageHasNamedElement>
+    <packageHasNamedElement>
+      <referencedType Id="7e187e5b-1b80-453d-ab0b-75fd28ff70f0" name="Dictionary&lt;Node&lt;T&gt;,List&lt;Arista&lt;T&gt;&gt;&gt;" isAbstract="false" isLeaf="false" cachedFullName="Dictionary&lt;Node&lt;T&gt;,List&lt;Arista&lt;T&gt;&gt;&gt;">
+        <elementDefinition Id="0d13b042-4d33-45d9-95be-f5a1e9f71f0b" />
+      </referencedType>
+    </packageHasNamedElement>
+    <packageHasNamedElement>
+      <referencedType Id="7359b0c0-0319-4aac-b1cc-a0a3d2968453" name="List&lt;Arista&lt;T&gt;&gt;" isAbstract="false" isLeaf="false" cachedFullName="List&lt;Arista&lt;T&gt;&gt;">
+        <elementDefinition Id="05572d1f-7cad-41bc-be5d-233e85c31232" />
+      </referencedType>
+    </packageHasNamedElement>
+    <packageHasNamedElement>
+      <referencedType Id="27b3ffc7-4546-4cc3-a0d4-d5009b25de7b" name="int" isAbstract="false" isLeaf="false" cachedFullName="int">
+        <elementDefinition Id="dce2601b-f67e-4562-9642-cd8781201840" />
+      </referencedType>
+    </packageHasNamedElement>
+    <packageHasNamedElement>
+      <referencedType Id="94065c2a-1639-48bd-bf7d-497f53a3b15f" name="List&lt;Nodo&lt;T&gt;&gt;" isAbstract="false" isLeaf="false" cachedFullName="List&lt;Nodo&lt;T&gt;&gt;">
+        <elementDefinition Id="90d95219-465d-4e80-8db0-e42ccc127c05" />
+      </referencedType>
+    </packageHasNamedElement>
+    <packageHasNamedElement>
+      <referencedType Id="7287cd8d-587a-4e9f-aef6-841d196c3b33" name="Graph&lt;T&gt;" isAbstract="false" isLeaf="false" cachedFullName="Graph&lt;T&gt;">
+        <elementDefinition Id="4ac5bce4-6e0c-452c-81bc-ed1ab3f3a2e4" />
+      </referencedType>
+    </packageHasNamedElement>
+    <packageHasNamedElement>
+      <referencedType Id="ee0aedd2-cc4a-4e6f-8931-8f77bc007f43" name="bool" isAbstract="false" isLeaf="false" cachedFullName="bool">
+        <elementDefinition Id="bc47231e-b575-4f7d-92d9-5a0fa5db43a2" />
+      </referencedType>
+    </packageHasNamedElement>
+  </packagedElements>
+  <package Id="b8229b09-17c3-4602-86d0-0c4da2242bdf" name="ModelingProject1">
+    <elementDefinition Id="a1bc16c3-52ee-4470-8c05-cd93d417f5c7" />
+    <profileInstances>
+      <packageHasProfileInstances Id="077f622f-314b-451e-a2a8-6e4cfee5b431">
+        <profileInstance Id="d9c98d70-552b-4900-a29d-4e0e525764f7" name="StandardProfileL2">
+          <elementDefinition Id="e34d544e-0fea-4ed6-ac5e-1b74119ac791" />
+        </profileInstance>
+        <elementDefinition Id="0caec977-1f8c-4ba3-a7db-8cc9ad9cc73b" />
+      </packageHasProfileInstances>
+      <packageHasProfileInstances Id="d457cec5-d0d9-4ff3-babd-112035275da3">
+        <profileInstance Id="6e1550b7-d971-4b56-a6d0-7c65370c4b44" name="StandardProfileL3">
+          <elementDefinition Id="532ea607-fb19-44b8-8502-3351b05452be" />
+        </profileInstance>
+        <elementDefinition Id="29349502-908c-4fda-9054-c48619c59ed0" />
+      </packageHasProfileInstances>
+    </profileInstances>
+  </package>
+</logicalClassDesignerModel>

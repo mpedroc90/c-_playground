@@ -1,0 +1,12 @@
+D:\Universidad\Pedro Carlos\MyList\WorkWithList\bin\Debug\WorkWithList.exe
+D:\Universidad\Pedro Carlos\MyList\WorkWithList\bin\Debug\WorkWithList.pdb
+D:\Universidad\Pedro Carlos\MyList\WorkWithList\bin\Debug\MyList.dll
+D:\Universidad\Pedro Carlos\MyList\WorkWithList\bin\Debug\MyList.pdb
+D:\Universidad\Pedro Carlos\MyList\WorkWithList\obj\Debug\ResolveAssemblyReference.cache
+D:\Universidad\Pedro Carlos\MyList\WorkWithList\obj\Debug\WorkWithList.ChooseGenerics.resources
+D:\Universidad\Pedro Carlos\MyList\WorkWithList\obj\Debug\WorkWithList.Form1.resources
+D:\Universidad\Pedro Carlos\MyList\WorkWithList\obj\Debug\WorkWithList.FormFixedList.resources
+D:\Universidad\Pedro Carlos\MyList\WorkWithList\obj\Debug\WorkWithList.Properties.Resources.resources
+D:\Universidad\Pedro Carlos\MyList\WorkWithList\obj\Debug\WorkWithList.csproj.GenerateResource.Cache
+D:\Universidad\Pedro Carlos\MyList\WorkWithList\obj\Debug\WorkWithList.exe
+D:\Universidad\Pedro Carlos\MyList\WorkWithList\obj\Debug\WorkWithList.pdb

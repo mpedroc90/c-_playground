@@ -1,0 +1,520 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SequenceDesignerModel xmlns:dm0="http://schemas.microsoft.com/VisualStudio/2008/DslTools/Core" xmlns:dm1="http://schemas.microsoft.com/dsltools/Kernel" xmlns:dm2="http://schemas.microsoft.com/dsltools/Component" xmlns:dm3="http://schemas.microsoft.com/dsltools/Activity" xmlns:dm4="http://schemas.microsoft.com/dsltools/Interaction" xmlns:dm5="http://schemas.microsoft.com/dsltools/UseCase" xmlns:dm6="http://schemas.microsoft.com/dsltools/UmlModelLibrary" xmlns:dm7="http://schemas.microsoft.com/dsltools/UmlDiagrams" dslVersion="1.0.0.0" Id="c2e9ddc5-cab2-48ee-8571-5ec892c35403" name="MainForm_InsertNodo" mode="DotNet" xmlns="http://schemas.microsoft.com/VisualStudio/TeamArchitect/SequenceDesigner">
+  <packagedElements>
+    <packageHasNamedElement>
+      <interaction Id="29c7084d-e675-4d8e-a215-c0164c5506a8" name="MainForm_InsertNodo" collapseFragmentsFlag="false" isActiveClass="false" isAbstract="false" isLeaf="false" isReentrant="false">
+        <fragments>
+          <behaviorExecutionSpecification Id="18e02974-dfef-4dfe-aae5-982a6d060fc2" name="BehaviorExecutionSpecification">
+            <coveredLifelines>
+              <lifelineMoniker Id="7a699a01-7e10-4fff-bd46-817b5109784b" LastKnownName="this : MainForm" />
+            </coveredLifelines>
+            <finish>
+              <executionOccurrenceSpecificationMoniker Id="73436a72-6a70-4687-8fe7-c5900f58072f" LastKnownName="ExecutionOccurrenceSpecification" />
+            </finish>
+            <start>
+              <executionOccurrenceSpecificationMoniker Id="ac2ba5d2-6d7a-4add-bd5c-238422a7b5a8" LastKnownName="ExecutionOccurrenceSpecification" />
+            </start>
+            <nestedOccurrences>
+              <messageOccurrenceSpecificationMoniker Id="6346c3f2-6d47-40a8-b0d2-c992a938ff8f" LastKnownName="MessageOccurrenceSpecification" />
+              <messageOccurrenceSpecificationMoniker Id="84ba5210-e8b5-40a3-8870-def580ae346a" LastKnownName="MessageOccurrenceSpecification" />
+              <messageOccurrenceSpecificationMoniker Id="ca6be12d-f04e-433a-a0ee-e1abdbea2d43" LastKnownName="MessageOccurrenceSpecification" />
+              <messageOccurrenceSpecificationMoniker Id="02db1557-e821-44d0-a4f9-83b753954cc5" LastKnownName="MessageOccurrenceSpecification" />
+              <messageOccurrenceSpecificationMoniker Id="b74d41dc-20ea-4461-a9e5-897fdb9d377a" LastKnownName="MessageOccurrenceSpecification" />
+            </nestedOccurrences>
+          </behaviorExecutionSpecification>
+          <executionOccurrenceSpecification Id="ac2ba5d2-6d7a-4add-bd5c-238422a7b5a8" name="ExecutionOccurrenceSpecification">
+            <event>
+              <executionOccurrenceSpecificationReferencesEvent>
+                <executionEventMoniker Id="71b34e60-9d56-4539-8808-fca22ec9f455" LastKnownName="ExecutionEvent" />
+              </executionOccurrenceSpecificationReferencesEvent>
+            </event>
+            <covered>
+              <lifelineMoniker Id="7a699a01-7e10-4fff-bd46-817b5109784b" LastKnownName="this : MainForm" />
+            </covered>
+          </executionOccurrenceSpecification>
+          <lostFoundTarget Id="d8f38445-231c-4281-a99e-583b04b4738e" name="LostFoundTarget" />
+          <messageOccurrenceSpecification Id="6346c3f2-6d47-40a8-b0d2-c992a938ff8f" name="MessageOccurrenceSpecification">
+            <covered>
+              <lifelineMoniker Id="7a699a01-7e10-4fff-bd46-817b5109784b" LastKnownName="this : MainForm" />
+            </covered>
+          </messageOccurrenceSpecification>
+          <behaviorExecutionSpecification Id="9b4bb83f-30f8-4b4b-9d15-79cdb2c71c12" name="BehaviorExecutionSpecification">
+            <coveredLifelines>
+              <lifelineMoniker Id="afb7c87a-9022-4626-9966-23afa45f7875" LastKnownName="nuevoNodo : Nodo" />
+            </coveredLifelines>
+            <finish>
+              <executionOccurrenceSpecificationMoniker Id="95c39ee6-50ab-4f3c-8dc8-0ec90e4817bb" LastKnownName="ExecutionOccurrenceSpecification" />
+            </finish>
+            <start>
+              <executionOccurrenceSpecificationMoniker Id="2b435caa-17a3-4255-b641-9c0bffdd5f43" LastKnownName="ExecutionOccurrenceSpecification" />
+            </start>
+            <nestedOccurrences>
+              <messageOccurrenceSpecificationMoniker Id="cfc774d9-8ef1-4378-aa99-3d65df729690" LastKnownName="MessageOccurrenceSpecification" />
+              <messageOccurrenceSpecificationMoniker Id="6a8e92f8-0bc7-48de-9409-bdc84ef3e3fe" LastKnownName="MessageOccurrenceSpecification" />
+              <executionOccurrenceSpecificationMoniker Id="49d33e17-36b4-4e97-8f7c-e9b301e3a9a6" LastKnownName="ExecutionOccurrenceSpecification" />
+              <executionOccurrenceSpecificationMoniker Id="3492a7a8-c1ba-490f-adc4-724c93eae315" LastKnownName="ExecutionOccurrenceSpecification" />
+              <messageOccurrenceSpecificationMoniker Id="6eaeaab6-ada1-44a2-82fa-f69c34007740" LastKnownName="MessageOccurrenceSpecification" />
+              <messageOccurrenceSpecificationMoniker Id="bf9d3ca3-6516-498e-9c5d-52114b1e5bd8" LastKnownName="MessageOccurrenceSpecification" />
+              <messageOccurrenceSpecificationMoniker Id="ac7cbddd-9b01-4af8-8863-9acb37a9199b" LastKnownName="MessageOccurrenceSpecification" />
+            </nestedOccurrences>
+          </behaviorExecutionSpecification>
+          <executionOccurrenceSpecification Id="2b435caa-17a3-4255-b641-9c0bffdd5f43" name="ExecutionOccurrenceSpecification">
+            <event>
+              <executionOccurrenceSpecificationReferencesEvent>
+                <executionEventMoniker Id="ddf9c4b0-0d58-4bd0-9c7c-773f66c42b70" LastKnownName="ExecutionEvent" />
+              </executionOccurrenceSpecificationReferencesEvent>
+            </event>
+            <covered>
+              <lifelineMoniker Id="afb7c87a-9022-4626-9966-23afa45f7875" LastKnownName="nuevoNodo : Nodo" />
+            </covered>
+          </executionOccurrenceSpecification>
+          <messageOccurrenceSpecification Id="84ba5210-e8b5-40a3-8870-def580ae346a" name="MessageOccurrenceSpecification">
+            <covered>
+              <lifelineMoniker Id="7a699a01-7e10-4fff-bd46-817b5109784b" LastKnownName="this : MainForm" />
+            </covered>
+          </messageOccurrenceSpecification>
+          <messageOccurrenceSpecification Id="cfc774d9-8ef1-4378-aa99-3d65df729690" name="MessageOccurrenceSpecification">
+            <covered>
+              <lifelineMoniker Id="afb7c87a-9022-4626-9966-23afa45f7875" LastKnownName="nuevoNodo : Nodo" />
+            </covered>
+          </messageOccurrenceSpecification>
+          <messageOccurrenceSpecification Id="6a8e92f8-0bc7-48de-9409-bdc84ef3e3fe" name="MessageOccurrenceSpecification">
+            <covered>
+              <lifelineMoniker Id="afb7c87a-9022-4626-9966-23afa45f7875" LastKnownName="nuevoNodo : Nodo" />
+            </covered>
+          </messageOccurrenceSpecification>
+          <behaviorExecutionSpecification Id="056cdc08-12a5-41e8-9589-3a5320fab979" name="BehaviorExecutionSpecification">
+            <coveredLifelines>
+              <lifelineMoniker Id="afb7c87a-9022-4626-9966-23afa45f7875" LastKnownName="nuevoNodo : Nodo" />
+            </coveredLifelines>
+            <finish>
+              <executionOccurrenceSpecificationMoniker Id="3492a7a8-c1ba-490f-adc4-724c93eae315" LastKnownName="ExecutionOccurrenceSpecification" />
+            </finish>
+            <start>
+              <executionOccurrenceSpecificationMoniker Id="49d33e17-36b4-4e97-8f7c-e9b301e3a9a6" LastKnownName="ExecutionOccurrenceSpecification" />
+            </start>
+            <nestedOccurrences>
+              <messageOccurrenceSpecificationMoniker Id="7116ca76-839b-40aa-93e2-66272d2f3bfb" LastKnownName="MessageOccurrenceSpecification" />
+            </nestedOccurrences>
+          </behaviorExecutionSpecification>
+          <executionOccurrenceSpecification Id="49d33e17-36b4-4e97-8f7c-e9b301e3a9a6" name="ExecutionOccurrenceSpecification">
+            <event>
+              <executionOccurrenceSpecificationReferencesEvent>
+                <executionEventMoniker Id="14484995-b7ed-4008-9075-667b2218f76f" LastKnownName="ExecutionEvent" />
+              </executionOccurrenceSpecificationReferencesEvent>
+            </event>
+            <covered>
+              <lifelineMoniker Id="afb7c87a-9022-4626-9966-23afa45f7875" LastKnownName="nuevoNodo : Nodo" />
+            </covered>
+          </executionOccurrenceSpecification>
+          <messageOccurrenceSpecification Id="7116ca76-839b-40aa-93e2-66272d2f3bfb" name="MessageOccurrenceSpecification">
+            <covered>
+              <lifelineMoniker Id="afb7c87a-9022-4626-9966-23afa45f7875" LastKnownName="nuevoNodo : Nodo" />
+            </covered>
+          </messageOccurrenceSpecification>
+          <executionOccurrenceSpecification Id="3492a7a8-c1ba-490f-adc4-724c93eae315" name="ExecutionOccurrenceSpecification">
+            <event>
+              <executionOccurrenceSpecificationReferencesEvent>
+                <executionEventMoniker Id="39143dcf-6f43-480a-9878-88b36d5416e6" LastKnownName="ExecutionEvent" />
+              </executionOccurrenceSpecificationReferencesEvent>
+            </event>
+            <covered>
+              <lifelineMoniker Id="afb7c87a-9022-4626-9966-23afa45f7875" LastKnownName="nuevoNodo : Nodo" />
+            </covered>
+          </executionOccurrenceSpecification>
+          <behaviorExecutionSpecification Id="736d6182-3be5-43e3-8022-e8704b400365" name="BehaviorExecutionSpecification">
+            <coveredLifelines>
+              <lifelineMoniker Id="d4fda7e5-0a3a-4541-b07c-253ffc5930be" LastKnownName="nuevoNodo.nodo : Nodo&lt;String&gt;" />
+            </coveredLifelines>
+            <finish>
+              <executionOccurrenceSpecificationMoniker Id="95403105-9d49-462a-a62c-8225e68c7560" LastKnownName="ExecutionOccurrenceSpecification" />
+            </finish>
+            <start>
+              <executionOccurrenceSpecificationMoniker Id="faba9c1d-b123-46f4-885a-ea9010b03d4d" LastKnownName="ExecutionOccurrenceSpecification" />
+            </start>
+            <nestedOccurrences>
+              <messageOccurrenceSpecificationMoniker Id="8b60a613-fb41-4fa9-bd50-df07cc8752de" LastKnownName="MessageOccurrenceSpecification" />
+              <messageOccurrenceSpecificationMoniker Id="bd6fd9a3-cae4-4870-9fa4-a5a3d8d12ef9" LastKnownName="MessageOccurrenceSpecification" />
+            </nestedOccurrences>
+          </behaviorExecutionSpecification>
+          <executionOccurrenceSpecification Id="faba9c1d-b123-46f4-885a-ea9010b03d4d" name="ExecutionOccurrenceSpecification">
+            <event>
+              <executionOccurrenceSpecificationReferencesEvent>
+                <executionEventMoniker Id="1baf2270-7df3-4824-b28a-31a177306289" LastKnownName="ExecutionEvent" />
+              </executionOccurrenceSpecificationReferencesEvent>
+            </event>
+            <covered>
+              <lifelineMoniker Id="d4fda7e5-0a3a-4541-b07c-253ffc5930be" LastKnownName="nuevoNodo.nodo : Nodo&lt;String&gt;" />
+            </covered>
+          </executionOccurrenceSpecification>
+          <messageOccurrenceSpecification Id="6eaeaab6-ada1-44a2-82fa-f69c34007740" name="MessageOccurrenceSpecification">
+            <covered>
+              <lifelineMoniker Id="afb7c87a-9022-4626-9966-23afa45f7875" LastKnownName="nuevoNodo : Nodo" />
+            </covered>
+          </messageOccurrenceSpecification>
+          <messageOccurrenceSpecification Id="8b60a613-fb41-4fa9-bd50-df07cc8752de" name="MessageOccurrenceSpecification">
+            <covered>
+              <lifelineMoniker Id="d4fda7e5-0a3a-4541-b07c-253ffc5930be" LastKnownName="nuevoNodo.nodo : Nodo&lt;String&gt;" />
+            </covered>
+          </messageOccurrenceSpecification>
+          <messageOccurrenceSpecification Id="bd6fd9a3-cae4-4870-9fa4-a5a3d8d12ef9" name="MessageOccurrenceSpecification">
+            <covered>
+              <lifelineMoniker Id="d4fda7e5-0a3a-4541-b07c-253ffc5930be" LastKnownName="nuevoNodo.nodo : Nodo&lt;String&gt;" />
+            </covered>
+          </messageOccurrenceSpecification>
+          <messageOccurrenceSpecification Id="bf9d3ca3-6516-498e-9c5d-52114b1e5bd8" name="MessageOccurrenceSpecification">
+            <covered>
+              <lifelineMoniker Id="afb7c87a-9022-4626-9966-23afa45f7875" LastKnownName="nuevoNodo : Nodo" />
+            </covered>
+          </messageOccurrenceSpecification>
+          <executionOccurrenceSpecification Id="95403105-9d49-462a-a62c-8225e68c7560" name="ExecutionOccurrenceSpecification">
+            <event>
+              <executionOccurrenceSpecificationReferencesEvent>
+                <executionEventMoniker Id="4d42e34f-a86e-44a6-bd40-d28f7adafd0b" LastKnownName="ExecutionEvent" />
+              </executionOccurrenceSpecificationReferencesEvent>
+            </event>
+            <covered>
+              <lifelineMoniker Id="d4fda7e5-0a3a-4541-b07c-253ffc5930be" LastKnownName="nuevoNodo.nodo : Nodo&lt;String&gt;" />
+            </covered>
+          </executionOccurrenceSpecification>
+          <messageOccurrenceSpecification Id="ac7cbddd-9b01-4af8-8863-9acb37a9199b" name="MessageOccurrenceSpecification">
+            <covered>
+              <lifelineMoniker Id="afb7c87a-9022-4626-9966-23afa45f7875" LastKnownName="nuevoNodo : Nodo" />
+            </covered>
+          </messageOccurrenceSpecification>
+          <messageOccurrenceSpecification Id="ca6be12d-f04e-433a-a0ee-e1abdbea2d43" name="MessageOccurrenceSpecification">
+            <covered>
+              <lifelineMoniker Id="7a699a01-7e10-4fff-bd46-817b5109784b" LastKnownName="this : MainForm" />
+            </covered>
+          </messageOccurrenceSpecification>
+          <executionOccurrenceSpecification Id="95c39ee6-50ab-4f3c-8dc8-0ec90e4817bb" name="ExecutionOccurrenceSpecification">
+            <event>
+              <executionOccurrenceSpecificationReferencesEvent>
+                <executionEventMoniker Id="104cf3f8-a3cd-4aa0-a5ab-e22ece59a341" LastKnownName="ExecutionEvent" />
+              </executionOccurrenceSpecificationReferencesEvent>
+            </event>
+            <covered>
+              <lifelineMoniker Id="afb7c87a-9022-4626-9966-23afa45f7875" LastKnownName="nuevoNodo : Nodo" />
+            </covered>
+          </executionOccurrenceSpecification>
+          <behaviorExecutionSpecification Id="78a6ef27-fa0b-4862-a573-90e11484089b" name="BehaviorExecutionSpecification">
+            <coveredLifelines>
+              <lifelineMoniker Id="385f0184-e94a-40b0-ae2d-54ca30fa381b" LastKnownName="this.shapeContainer1 : MiFormaContenedor" />
+            </coveredLifelines>
+            <finish>
+              <executionOccurrenceSpecificationMoniker Id="28df19d0-e655-4159-85d2-310e209f5689" LastKnownName="ExecutionOccurrenceSpecification" />
+            </finish>
+            <start>
+              <executionOccurrenceSpecificationMoniker Id="e828be75-3286-42d7-8bcc-0158d1016571" LastKnownName="ExecutionOccurrenceSpecification" />
+            </start>
+            <nestedOccurrences>
+              <messageOccurrenceSpecificationMoniker Id="d3d6def6-aab1-44a9-8568-b760a9ed4a7f" LastKnownName="MessageOccurrenceSpecification" />
+              <messageOccurrenceSpecificationMoniker Id="a3c1035e-5e74-4b08-bf32-78581df2e30c" LastKnownName="MessageOccurrenceSpecification" />
+              <messageOccurrenceSpecificationMoniker Id="370f794e-2ed5-4061-a337-e8f49279e49d" LastKnownName="MessageOccurrenceSpecification" />
+              <messageOccurrenceSpecificationMoniker Id="7201f58d-5c62-4192-a3d6-fba47901da5a" LastKnownName="MessageOccurrenceSpecification" />
+            </nestedOccurrences>
+          </behaviorExecutionSpecification>
+          <executionOccurrenceSpecification Id="e828be75-3286-42d7-8bcc-0158d1016571" name="ExecutionOccurrenceSpecification">
+            <event>
+              <executionOccurrenceSpecificationReferencesEvent>
+                <executionEventMoniker Id="e37dcb59-781d-40c7-99fb-9ff7bb719bc7" LastKnownName="ExecutionEvent" />
+              </executionOccurrenceSpecificationReferencesEvent>
+            </event>
+            <covered>
+              <lifelineMoniker Id="385f0184-e94a-40b0-ae2d-54ca30fa381b" LastKnownName="this.shapeContainer1 : MiFormaContenedor" />
+            </covered>
+          </executionOccurrenceSpecification>
+          <messageOccurrenceSpecification Id="02db1557-e821-44d0-a4f9-83b753954cc5" name="MessageOccurrenceSpecification">
+            <covered>
+              <lifelineMoniker Id="7a699a01-7e10-4fff-bd46-817b5109784b" LastKnownName="this : MainForm" />
+            </covered>
+          </messageOccurrenceSpecification>
+          <messageOccurrenceSpecification Id="d3d6def6-aab1-44a9-8568-b760a9ed4a7f" name="MessageOccurrenceSpecification">
+            <covered>
+              <lifelineMoniker Id="385f0184-e94a-40b0-ae2d-54ca30fa381b" LastKnownName="this.shapeContainer1 : MiFormaContenedor" />
+            </covered>
+          </messageOccurrenceSpecification>
+          <behaviorExecutionSpecification Id="848dfc2a-ac8c-4fcf-a6d1-25c235d088bd" name="BehaviorExecutionSpecification">
+            <coveredLifelines>
+              <lifelineMoniker Id="da87e9fa-ece6-4ac4-8aa4-3d1b1a481224" LastKnownName="Shapes : ShapeCollection" />
+            </coveredLifelines>
+            <finish>
+              <executionOccurrenceSpecificationMoniker Id="6cb4587a-1acd-405b-9df0-27308915cf40" LastKnownName="ExecutionOccurrenceSpecification" />
+            </finish>
+            <start>
+              <executionOccurrenceSpecificationMoniker Id="a5a43464-e42f-433d-b13c-6635ea764ddc" LastKnownName="ExecutionOccurrenceSpecification" />
+            </start>
+            <nestedOccurrences>
+              <messageOccurrenceSpecificationMoniker Id="60fd443f-436f-4ab2-857f-f59ce74d926d" LastKnownName="MessageOccurrenceSpecification" />
+              <messageOccurrenceSpecificationMoniker Id="09f5ed09-a85d-4104-b7ea-6fb30e856465" LastKnownName="MessageOccurrenceSpecification" />
+            </nestedOccurrences>
+          </behaviorExecutionSpecification>
+          <executionOccurrenceSpecification Id="a5a43464-e42f-433d-b13c-6635ea764ddc" name="ExecutionOccurrenceSpecification">
+            <event>
+              <executionOccurrenceSpecificationReferencesEvent>
+                <executionEventMoniker Id="447c0b4b-769a-4832-a826-a8bc1cb02a5d" LastKnownName="ExecutionEvent" />
+              </executionOccurrenceSpecificationReferencesEvent>
+            </event>
+            <covered>
+              <lifelineMoniker Id="da87e9fa-ece6-4ac4-8aa4-3d1b1a481224" LastKnownName="Shapes : ShapeCollection" />
+            </covered>
+          </executionOccurrenceSpecification>
+          <messageOccurrenceSpecification Id="60fd443f-436f-4ab2-857f-f59ce74d926d" name="MessageOccurrenceSpecification">
+            <covered>
+              <lifelineMoniker Id="da87e9fa-ece6-4ac4-8aa4-3d1b1a481224" LastKnownName="Shapes : ShapeCollection" />
+            </covered>
+          </messageOccurrenceSpecification>
+          <messageOccurrenceSpecification Id="a3c1035e-5e74-4b08-bf32-78581df2e30c" name="MessageOccurrenceSpecification">
+            <covered>
+              <lifelineMoniker Id="385f0184-e94a-40b0-ae2d-54ca30fa381b" LastKnownName="this.shapeContainer1 : MiFormaContenedor" />
+            </covered>
+          </messageOccurrenceSpecification>
+          <messageOccurrenceSpecification Id="370f794e-2ed5-4061-a337-e8f49279e49d" name="MessageOccurrenceSpecification">
+            <covered>
+              <lifelineMoniker Id="385f0184-e94a-40b0-ae2d-54ca30fa381b" LastKnownName="this.shapeContainer1 : MiFormaContenedor" />
+            </covered>
+          </messageOccurrenceSpecification>
+          <messageOccurrenceSpecification Id="09f5ed09-a85d-4104-b7ea-6fb30e856465" name="MessageOccurrenceSpecification">
+            <covered>
+              <lifelineMoniker Id="da87e9fa-ece6-4ac4-8aa4-3d1b1a481224" LastKnownName="Shapes : ShapeCollection" />
+            </covered>
+          </messageOccurrenceSpecification>
+          <executionOccurrenceSpecification Id="6cb4587a-1acd-405b-9df0-27308915cf40" name="ExecutionOccurrenceSpecification">
+            <event>
+              <executionOccurrenceSpecificationReferencesEvent>
+                <executionEventMoniker Id="16b5f0f2-a886-4cb5-9848-edeabd55dda5" LastKnownName="ExecutionEvent" />
+              </executionOccurrenceSpecificationReferencesEvent>
+            </event>
+            <covered>
+              <lifelineMoniker Id="da87e9fa-ece6-4ac4-8aa4-3d1b1a481224" LastKnownName="Shapes : ShapeCollection" />
+            </covered>
+          </executionOccurrenceSpecification>
+          <messageOccurrenceSpecification Id="7201f58d-5c62-4192-a3d6-fba47901da5a" name="MessageOccurrenceSpecification">
+            <covered>
+              <lifelineMoniker Id="385f0184-e94a-40b0-ae2d-54ca30fa381b" LastKnownName="this.shapeContainer1 : MiFormaContenedor" />
+            </covered>
+          </messageOccurrenceSpecification>
+          <messageOccurrenceSpecification Id="b74d41dc-20ea-4461-a9e5-897fdb9d377a" name="MessageOccurrenceSpecification">
+            <covered>
+              <lifelineMoniker Id="7a699a01-7e10-4fff-bd46-817b5109784b" LastKnownName="this : MainForm" />
+            </covered>
+          </messageOccurrenceSpecification>
+          <executionOccurrenceSpecification Id="28df19d0-e655-4159-85d2-310e209f5689" name="ExecutionOccurrenceSpecification">
+            <event>
+              <executionOccurrenceSpecificationReferencesEvent>
+                <executionEventMoniker Id="0b955617-c12d-4ae8-940c-b15b8d0aa61a" LastKnownName="ExecutionEvent" />
+              </executionOccurrenceSpecificationReferencesEvent>
+            </event>
+            <covered>
+              <lifelineMoniker Id="385f0184-e94a-40b0-ae2d-54ca30fa381b" LastKnownName="this.shapeContainer1 : MiFormaContenedor" />
+            </covered>
+          </executionOccurrenceSpecification>
+          <executionOccurrenceSpecification Id="73436a72-6a70-4687-8fe7-c5900f58072f" name="ExecutionOccurrenceSpecification">
+            <event>
+              <executionOccurrenceSpecificationReferencesEvent>
+                <executionEventMoniker Id="a9373ca9-2a24-425d-b6e3-f583dfd1d213" LastKnownName="ExecutionEvent" />
+              </executionOccurrenceSpecificationReferencesEvent>
+            </event>
+            <covered>
+              <lifelineMoniker Id="7a699a01-7e10-4fff-bd46-817b5109784b" LastKnownName="this : MainForm" />
+            </covered>
+          </executionOccurrenceSpecification>
+        </fragments>
+        <lifelines>
+          <lifeline Id="7a699a01-7e10-4fff-bd46-817b5109784b" name="this : MainForm" isActor="false" lifelineDisplayName="this : MainForm" referencedInstance="(Assembly=&quot;file:///E:/Pedro Carlos/Works/C%2523/Graph/Visual/bin/Debug/Visual.exe&quot; Namespace=Visual Type=MainForm ObjectInstance=&quot;Object instance 3&quot;)" referencedType="Visual‎.MainForm">
+            <referencesInternal>
+              <reference Id="99eb0cba-1331-46b5-a8ce-38914e1805a1" handle="+ Id.Equals(&quot;Microsoft.Solution.ClassView&quot;) /&#xD;&#xA;/&#xD;&#xA;+ Id.EqualsIgnoreCase(&quot;(Namespace=Visual)&quot;)/&#xD;&#xA;&quot;Microsoft.Contains&quot;/&#xD;&#xA;+ Id.EqualsIgnoreCase(&quot;(Assembly=&amp;quot;file:///E:/Pedro Carlos/Works/C%2523/Graph/Visual/bin/Debug/Visual.exe&amp;quot; Namespace=Visual Type=MainForm)&quot;)" tag="DGQL" />
+              <reference Id="3d627a3f-8056-4149-8401-c588cde63136" handle="(Assembly=&quot;file:///E:/Pedro Carlos/Works/C%2523/Graph/Visual/bin/Debug/Visual.exe&quot; Namespace=Visual Type=MainForm)" tag="DGML" />
+            </referencesInternal>
+            <topLevelOccurrences>
+              <executionOccurrenceSpecificationMoniker Id="ac2ba5d2-6d7a-4add-bd5c-238422a7b5a8" LastKnownName="ExecutionOccurrenceSpecification" />
+              <executionOccurrenceSpecificationMoniker Id="73436a72-6a70-4687-8fe7-c5900f58072f" LastKnownName="ExecutionOccurrenceSpecification" />
+            </topLevelOccurrences>
+          </lifeline>
+          <lifeline Id="afb7c87a-9022-4626-9966-23afa45f7875" name="nuevoNodo : Nodo" isActor="false" lifelineDisplayName="nuevoNodo : Nodo" referencedInstance="(Assembly=&quot;file:///E:/Pedro Carlos/Works/C%2523/Graph/Visual/bin/Debug/Visual.exe&quot; Namespace=Visual Type=Nodo ObjectInstance=&quot;Object instance 7&quot;)" referencedType="Visual‎.Nodo">
+            <referencesInternal>
+              <reference Id="8cb7bd59-c80a-412e-a125-bc8f01a2a35a" handle="+ Id.Equals(&quot;Microsoft.Solution.ClassView&quot;) /&#xD;&#xA;/&#xD;&#xA;+ Id.EqualsIgnoreCase(&quot;(Namespace=Visual)&quot;)/&#xD;&#xA;&quot;Microsoft.Contains&quot;/&#xD;&#xA;+ Id.EqualsIgnoreCase(&quot;(Assembly=&amp;quot;file:///E:/Pedro Carlos/Works/C%2523/Graph/Visual/bin/Debug/Visual.exe&amp;quot; Namespace=Visual Type=Nodo)&quot;)" tag="DGQL" />
+              <reference Id="f7ac8908-bd84-4ba1-aff5-f5533a233177" handle="(Assembly=&quot;file:///E:/Pedro Carlos/Works/C%2523/Graph/Visual/bin/Debug/Visual.exe&quot; Namespace=Visual Type=Nodo)" tag="DGML" />
+            </referencesInternal>
+            <topLevelOccurrences>
+              <executionOccurrenceSpecificationMoniker Id="2b435caa-17a3-4255-b641-9c0bffdd5f43" LastKnownName="ExecutionOccurrenceSpecification" />
+              <executionOccurrenceSpecificationMoniker Id="95c39ee6-50ab-4f3c-8dc8-0ec90e4817bb" LastKnownName="ExecutionOccurrenceSpecification" />
+            </topLevelOccurrences>
+          </lifeline>
+          <lifeline Id="d4fda7e5-0a3a-4541-b07c-253ffc5930be" name="nuevoNodo.nodo : Nodo&lt;String&gt;" isActor="false" lifelineDisplayName="nuevoNodo.nodo : Nodo&lt;String&gt;" referencedInstance="(Assembly=&quot;file:///E:/Pedro Carlos/Works/C%2523/Graph/Graph/bin/Debug/Graph.dll&quot; Namespace=Grafo Type=(Name=Nodo GenericParameterCount=1 GenericArguments=[(Assembly=&quot;$(FxReferenceAssembliesUri)/.NETFramework/v4.5/mscorlib.dll&quot; Namespace=System Type=String)]) ObjectInstance=&quot;Object instance 47&quot;)" referencedType="Grafo‎.Nodo‎&lt;String‎&gt;">
+            <referencesInternal>
+              <reference Id="497107b4-ebd2-443b-a42f-de3ab44992bb" handle="+ Id.Equals(&quot;Microsoft.Solution.ClassView&quot;) /&#xD;&#xA;/&#xD;&#xA;+ Id.EqualsIgnoreCase(&quot;(Namespace=Grafo)&quot;)/&#xD;&#xA;&quot;Microsoft.Contains&quot;/&#xD;&#xA;+ Id.EqualsIgnoreCase(&quot;(Assembly=&amp;quot;file:///E:/Pedro Carlos/Works/C%2523/Graph/Graph/bin/Debug/Graph.dll&amp;quot; Namespace=Grafo Type=(Name=Nodo GenericParameterCount=1))&quot;)" tag="DGQL" />
+              <reference Id="e0d59cc4-3908-4e51-9fc5-28e6196ed5fc" handle="(Assembly=&quot;file:///E:/Pedro Carlos/Works/C%2523/Graph/Graph/bin/Debug/Graph.dll&quot; Namespace=Grafo Type=(Name=Nodo GenericParameterCount=1))" tag="DGML" />
+            </referencesInternal>
+            <topLevelOccurrences>
+              <executionOccurrenceSpecificationMoniker Id="faba9c1d-b123-46f4-885a-ea9010b03d4d" LastKnownName="ExecutionOccurrenceSpecification" />
+              <executionOccurrenceSpecificationMoniker Id="95403105-9d49-462a-a62c-8225e68c7560" LastKnownName="ExecutionOccurrenceSpecification" />
+            </topLevelOccurrences>
+          </lifeline>
+          <lifeline Id="385f0184-e94a-40b0-ae2d-54ca30fa381b" name="this.shapeContainer1 : MiFormaContenedor" isActor="false" lifelineDisplayName="this.shapeContainer1 : MiFormaContenedor" referencedInstance="(Assembly=&quot;file:///E:/Pedro Carlos/Works/C%2523/Graph/Visual/bin/Debug/Visual.exe&quot; Namespace=Visual Type=MainForm Member=shapeContainer1 ObjectInstance=&quot;Object instance 6&quot;)" referencedType="Visual‎.MiFormaContenedor">
+            <referencesInternal>
+              <reference Id="60584580-3b85-4cca-aec3-9908d6fcc04b" handle="+ Id.Equals(&quot;Microsoft.Solution.ClassView&quot;) /&#xD;&#xA;/&#xD;&#xA;+ Id.EqualsIgnoreCase(&quot;(Namespace=Visual)&quot;)/&#xD;&#xA;&quot;Microsoft.Contains&quot;/&#xD;&#xA;+ Id.EqualsIgnoreCase(&quot;(Assembly=&amp;quot;file:///E:/Pedro Carlos/Works/C%2523/Graph/Visual/bin/Debug/Visual.exe&amp;quot; Namespace=Visual Type=MiFormaContenedor)&quot;)" tag="DGQL" />
+              <reference Id="d8eefb8e-31aa-4e50-9203-3acd9711b3cd" handle="(Assembly=&quot;file:///E:/Pedro Carlos/Works/C%2523/Graph/Visual/bin/Debug/Visual.exe&quot; Namespace=Visual Type=MiFormaContenedor)" tag="DGML" />
+            </referencesInternal>
+            <topLevelOccurrences>
+              <executionOccurrenceSpecificationMoniker Id="e828be75-3286-42d7-8bcc-0158d1016571" LastKnownName="ExecutionOccurrenceSpecification" />
+              <executionOccurrenceSpecificationMoniker Id="28df19d0-e655-4159-85d2-310e209f5689" LastKnownName="ExecutionOccurrenceSpecification" />
+            </topLevelOccurrences>
+          </lifeline>
+          <lifeline Id="da87e9fa-ece6-4ac4-8aa4-3d1b1a481224" name="Shapes : ShapeCollection" isActor="false" lifelineDisplayName="Shapes : ShapeCollection" referencedInstance="(Assembly=&quot;file:///E:/Pedro Carlos/Works/C%2523/Graph/Visual/bin/Debug/Visual.exe&quot; Namespace=Visual Type=MiFormaContenedor Member=(Name=Add OverloadingParameters=[(Assembly=&quot;$(ReferenceAssembliesUri)/Microsoft/VBPowerPacks/v10.0/Microsoft.VisualBasic.PowerPacks.Vs.dll&quot; Namespace=Microsoft.VisualBasic.PowerPacks Type=Shape)]) Statement=[1,1,2] ObjectInstance=&quot;Object instance 64&quot;)" referencedType="Microsoft‎.VisualBasic‎.PowerPacks‎.ShapeCollection">
+            <referencesInternal>
+              <reference Id="81a16ad3-7986-4a68-b654-809ae6ec7fee" handle="+ Id.Equals(&quot;Microsoft.Solution.ClassView&quot;) /&#xD;&#xA;/&#xD;&#xA;+ Id.EqualsIgnoreCase(&quot;(Namespace=Microsoft.VisualBasic.PowerPacks)&quot;)/&#xD;&#xA;&quot;Microsoft.Contains&quot;/&#xD;&#xA;+ Id.EqualsIgnoreCase(&quot;(Assembly=&amp;quot;$(ReferenceAssembliesUri)/Microsoft/VBPowerPacks/v10.0/Microsoft.VisualBasic.PowerPacks.Vs.dll&amp;quot; Namespace=Microsoft.VisualBasic.PowerPacks Type=ShapeCollection)&quot;)" tag="DGQL" />
+              <reference Id="15b65de1-86dd-40e5-ab84-a79c0cc70e40" handle="(Assembly=&quot;$(ReferenceAssembliesUri)/Microsoft/VBPowerPacks/v10.0/Microsoft.VisualBasic.PowerPacks.Vs.dll&quot; Namespace=Microsoft.VisualBasic.PowerPacks Type=ShapeCollection)" tag="DGML" />
+            </referencesInternal>
+            <topLevelOccurrences>
+              <executionOccurrenceSpecificationMoniker Id="a5a43464-e42f-433d-b13c-6635ea764ddc" LastKnownName="ExecutionOccurrenceSpecification" />
+              <executionOccurrenceSpecificationMoniker Id="6cb4587a-1acd-405b-9df0-27308915cf40" LastKnownName="ExecutionOccurrenceSpecification" />
+            </topLevelOccurrences>
+          </lifeline>
+        </lifelines>
+        <messages>
+          <message Id="a50508e3-6255-474e-802a-83432056c4d9" name="InsertNodo" messageKind="Found" messageSort="AsynchCall" createSelfMessage="false">
+            <referencesInternal>
+              <reference Id="767ef5ce-7580-4527-bb1c-64fa6117230b" handle="+ Id.Equals(&quot;Microsoft.Solution.ClassView&quot;) /&#xD;&#xA;/&#xD;&#xA;+ Id.EqualsIgnoreCase(&quot;(Namespace=Visual)&quot;)/&#xD;&#xA;&quot;Microsoft.Contains&quot;/&#xD;&#xA;+ Id.EqualsIgnoreCase(&quot;(Assembly=&amp;quot;file:///E:/Pedro Carlos/Works/C%2523/Graph/Visual/bin/Debug/Visual.exe&amp;quot; Namespace=Visual Type=MainForm)&quot;)/&#xD;&#xA;&quot;Microsoft.Contains&quot;/&#xD;&#xA;+ Id.EqualsIgnoreCase(&quot;(Assembly=&amp;quot;file:///E:/Pedro Carlos/Works/C%2523/Graph/Visual/bin/Debug/Visual.exe&amp;quot; Namespace=Visual Type=MainForm Member=(Name=InsertNodo OverloadingParameters=[(Assembly=&amp;quot;$(FxReferenceAssembliesUri)/.NETFramework/v4.5/mscorlib.dll&amp;quot; Namespace=System Type=Object),(Assembly=&amp;quot;$(FxReferenceAssembliesUri)/.NETFramework/v4.5/System.Windows.Forms.dll&amp;quot; Namespace=System.Windows.Forms Type=MouseEventArgs)]))&quot;)" tag="DGQL" />
+              <reference Id="80afff8b-23ba-4a80-b7d5-053471a66911" handle="(Assembly=&quot;file:///E:/Pedro Carlos/Works/C%2523/Graph/Visual/bin/Debug/Visual.exe&quot; Namespace=Visual Type=MainForm Member=(Name=InsertNodo OverloadingParameters=[(Assembly=&quot;$(FxReferenceAssembliesUri)/.NETFramework/v4.5/mscorlib.dll&quot; Namespace=System Type=Object),(Assembly=&quot;$(FxReferenceAssembliesUri)/.NETFramework/v4.5/System.Windows.Forms.dll&quot; Namespace=System.Windows.Forms Type=MouseEventArgs)]))" tag="DGML" />
+            </referencesInternal>
+            <sendEvent>
+              <lostFoundTargetMoniker Id="d8f38445-231c-4281-a99e-583b04b4738e" LastKnownName="LostFoundTarget" />
+            </sendEvent>
+            <receiveEvent>
+              <messageOccurrenceSpecificationMoniker Id="6346c3f2-6d47-40a8-b0d2-c992a938ff8f" LastKnownName="MessageOccurrenceSpecification" />
+            </receiveEvent>
+          </message>
+          <message Id="80364aaa-af81-4922-a03b-e1e2f4bed590" name="Create Nodo" messageKind="Complete" messageSort="CreateMessage" createSelfMessage="false" signatureText="new Nodo(&quot;nuevo&quot;, e.Location,shapeContainer1)">
+            <referencesInternal>
+              <reference Id="3ee95fe1-bf71-47fe-8208-2564410cce21" handle="+ Id.Equals(&quot;Microsoft.Solution.ClassView&quot;) /&#xD;&#xA;/&#xD;&#xA;+ Id.EqualsIgnoreCase(&quot;(Namespace=Visual)&quot;)/&#xD;&#xA;&quot;Microsoft.Contains&quot;/&#xD;&#xA;+ Id.EqualsIgnoreCase(&quot;(Assembly=&amp;quot;file:///E:/Pedro Carlos/Works/C%2523/Graph/Visual/bin/Debug/Visual.exe&amp;quot; Namespace=Visual Type=Nodo)&quot;)/&#xD;&#xA;&quot;Microsoft.Contains&quot;/&#xD;&#xA;+ Id.EqualsIgnoreCase(&quot;(Assembly=&amp;quot;file:///E:/Pedro Carlos/Works/C%2523/Graph/Visual/bin/Debug/Visual.exe&amp;quot; Namespace=Visual Type=Nodo Member=(Name=.ctor OverloadingParameters=[(Assembly=&amp;quot;$(FxReferenceAssembliesUri)/.NETFramework/v4.5/mscorlib.dll&amp;quot; Namespace=System Type=String),(Assembly=&amp;quot;$(FxReferenceAssembliesUri)/.NETFramework/v4.5/System.Drawing.dll&amp;quot; Namespace=System.Drawing Type=Point),(Assembly=&amp;quot;file:///E:/Pedro Carlos/Works/C%2523/Graph/Visual/bin/Debug/Visual.exe&amp;quot; Namespace=Visual Type=MiFormaContenedor)]))&quot;)" tag="DGQL" />
+              <reference Id="21fa93ce-c058-4ac9-89c7-60f600d6f022" handle="(Assembly=&quot;file:///E:/Pedro Carlos/Works/C%2523/Graph/Visual/bin/Debug/Visual.exe&quot; Namespace=Visual Type=Nodo Member=(Name=.ctor OverloadingParameters=[(Assembly=&quot;$(FxReferenceAssembliesUri)/.NETFramework/v4.5/mscorlib.dll&quot; Namespace=System Type=String),(Assembly=&quot;$(FxReferenceAssembliesUri)/.NETFramework/v4.5/System.Drawing.dll&quot; Namespace=System.Drawing Type=Point),(Assembly=&quot;file:///E:/Pedro Carlos/Works/C%2523/Graph/Visual/bin/Debug/Visual.exe&quot; Namespace=Visual Type=MiFormaContenedor)]))" tag="DGML" />
+            </referencesInternal>
+            <sendEvent>
+              <messageOccurrenceSpecificationMoniker Id="84ba5210-e8b5-40a3-8870-def580ae346a" LastKnownName="MessageOccurrenceSpecification" />
+            </sendEvent>
+            <receiveEvent>
+              <messageOccurrenceSpecificationMoniker Id="cfc774d9-8ef1-4378-aa99-3d65df729690" LastKnownName="MessageOccurrenceSpecification" />
+            </receiveEvent>
+          </message>
+          <message Id="83eedcf1-fabd-45ed-b8b0-188aeae124a6" name="Create OvalShape" messageKind="Complete" messageSort="CreateMessage" createSelfMessage="true">
+            <referencesInternal>
+              <reference Id="aecf5962-b055-45ed-992a-6697d70f534a" handle="+ Id.Equals(&quot;Microsoft.Solution.ClassView&quot;) /&#xD;&#xA;/&#xD;&#xA;+ Id.EqualsIgnoreCase(&quot;(Namespace=Microsoft.VisualBasic.PowerPacks)&quot;)/&#xD;&#xA;&quot;Microsoft.Contains&quot;/&#xD;&#xA;+ Id.EqualsIgnoreCase(&quot;(Assembly=&amp;quot;$(ReferenceAssembliesUri)/Microsoft/VBPowerPacks/v10.0/Microsoft.VisualBasic.PowerPacks.Vs.dll&amp;quot; Namespace=Microsoft.VisualBasic.PowerPacks Type=OvalShape)&quot;)/&#xD;&#xA;&quot;Microsoft.Contains&quot;/&#xD;&#xA;+ Id.EqualsIgnoreCase(&quot;(Assembly=&amp;quot;$(ReferenceAssembliesUri)/Microsoft/VBPowerPacks/v10.0/Microsoft.VisualBasic.PowerPacks.Vs.dll&amp;quot; Namespace=Microsoft.VisualBasic.PowerPacks Type=OvalShape Member=.ctor)&quot;)" tag="DGQL" />
+              <reference Id="4a7b58f2-c411-4de9-bcca-b68174e318c5" handle="(Assembly=&quot;$(ReferenceAssembliesUri)/Microsoft/VBPowerPacks/v10.0/Microsoft.VisualBasic.PowerPacks.Vs.dll&quot; Namespace=Microsoft.VisualBasic.PowerPacks Type=OvalShape Member=.ctor)" tag="DGML" />
+            </referencesInternal>
+            <sendEvent>
+              <messageOccurrenceSpecificationMoniker Id="6a8e92f8-0bc7-48de-9409-bdc84ef3e3fe" LastKnownName="MessageOccurrenceSpecification" />
+            </sendEvent>
+            <receiveEvent>
+              <messageOccurrenceSpecificationMoniker Id="7116ca76-839b-40aa-93e2-66272d2f3bfb" LastKnownName="MessageOccurrenceSpecification" />
+            </receiveEvent>
+          </message>
+          <message Id="d7dba989-59c9-4603-89da-85e6db564054" name="Create Nodo‎&lt;String‎&gt;" messageKind="Complete" messageSort="CreateMessage" createSelfMessage="false" signatureText="new Nodo&lt;string&gt;(ciudad)">
+            <referencesInternal>
+              <reference Id="fb052eb7-593d-4d76-9ef9-4dce76703339" handle="+ Id.Equals(&quot;Microsoft.Solution.ClassView&quot;) /&#xD;&#xA;/&#xD;&#xA;+ Id.EqualsIgnoreCase(&quot;(Namespace=Grafo)&quot;)/&#xD;&#xA;&quot;Microsoft.Contains&quot;/&#xD;&#xA;+ Id.EqualsIgnoreCase(&quot;(Assembly=&amp;quot;file:///E:/Pedro Carlos/Works/C%2523/Graph/Graph/bin/Debug/Graph.dll&amp;quot; Namespace=Grafo Type=(Name=Nodo GenericParameterCount=1))&quot;)/&#xD;&#xA;&quot;Microsoft.Contains&quot;/&#xD;&#xA;+ Id.EqualsIgnoreCase(&quot;(Assembly=&amp;quot;file:///E:/Pedro Carlos/Works/C%2523/Graph/Graph/bin/Debug/Graph.dll&amp;quot; Namespace=Grafo Type=(Name=Nodo GenericParameterCount=1) Member=(Name=.ctor OverloadingParameters=[(Assembly=&amp;quot;file:///E:/Pedro Carlos/Works/C%2523/Graph/Graph/bin/Debug/Graph.dll&amp;quot; Namespace=Grafo Type=(Name=Nodo GenericParameterCount=1) ParameterIdentifier=0)]))&quot;)" tag="DGQL" />
+              <reference Id="fbe46461-cb4e-45ed-a6e8-36e2417cb7d7" handle="(Assembly=&quot;file:///E:/Pedro Carlos/Works/C%2523/Graph/Graph/bin/Debug/Graph.dll&quot; Namespace=Grafo Type=(Name=Nodo GenericParameterCount=1) Member=(Name=.ctor OverloadingParameters=[(Assembly=&quot;file:///E:/Pedro Carlos/Works/C%2523/Graph/Graph/bin/Debug/Graph.dll&quot; Namespace=Grafo Type=(Name=Nodo GenericParameterCount=1) ParameterIdentifier=0)]))" tag="DGML" />
+            </referencesInternal>
+            <sendEvent>
+              <messageOccurrenceSpecificationMoniker Id="6eaeaab6-ada1-44a2-82fa-f69c34007740" LastKnownName="MessageOccurrenceSpecification" />
+            </sendEvent>
+            <receiveEvent>
+              <messageOccurrenceSpecificationMoniker Id="8b60a613-fb41-4fa9-bd50-df07cc8752de" LastKnownName="MessageOccurrenceSpecification" />
+            </receiveEvent>
+          </message>
+          <message Id="a2369c83-0116-4ce2-aa4c-b04caf7d77d3" name="&lt;&lt;return&gt;&gt;" messageKind="Complete" messageSort="Reply" createSelfMessage="false">
+            <sendEvent>
+              <messageOccurrenceSpecificationMoniker Id="bd6fd9a3-cae4-4870-9fa4-a5a3d8d12ef9" LastKnownName="MessageOccurrenceSpecification" />
+            </sendEvent>
+            <receiveEvent>
+              <messageOccurrenceSpecificationMoniker Id="bf9d3ca3-6516-498e-9c5d-52114b1e5bd8" LastKnownName="MessageOccurrenceSpecification" />
+            </receiveEvent>
+          </message>
+          <message Id="33892b7b-9292-46e0-9e1d-e5f6b22efdd0" name="&lt;&lt;return&gt;&gt;" messageKind="Complete" messageSort="Reply" createSelfMessage="false">
+            <sendEvent>
+              <messageOccurrenceSpecificationMoniker Id="ac7cbddd-9b01-4af8-8863-9acb37a9199b" LastKnownName="MessageOccurrenceSpecification" />
+            </sendEvent>
+            <receiveEvent>
+              <messageOccurrenceSpecificationMoniker Id="ca6be12d-f04e-433a-a0ee-e1abdbea2d43" LastKnownName="MessageOccurrenceSpecification" />
+            </receiveEvent>
+          </message>
+          <message Id="5bb2b81a-0cc2-4068-ae48-73a7ad627187" name="Add" messageKind="Complete" messageSort="SynchCall" createSelfMessage="false" signatureText="shapeContainer1.Add(nuevoNodo)">
+            <referencesInternal>
+              <reference Id="ad4c27a0-4092-4f09-a041-f43b2a64e071" handle="+ Id.Equals(&quot;Microsoft.Solution.ClassView&quot;) /&#xD;&#xA;/&#xD;&#xA;+ Id.EqualsIgnoreCase(&quot;(Namespace=Visual)&quot;)/&#xD;&#xA;&quot;Microsoft.Contains&quot;/&#xD;&#xA;+ Id.EqualsIgnoreCase(&quot;(Assembly=&amp;quot;file:///E:/Pedro Carlos/Works/C%2523/Graph/Visual/bin/Debug/Visual.exe&amp;quot; Namespace=Visual Type=MiFormaContenedor)&quot;)/&#xD;&#xA;&quot;Microsoft.Contains&quot;/&#xD;&#xA;+ Id.EqualsIgnoreCase(&quot;(Assembly=&amp;quot;file:///E:/Pedro Carlos/Works/C%2523/Graph/Visual/bin/Debug/Visual.exe&amp;quot; Namespace=Visual Type=MiFormaContenedor Member=(Name=Add OverloadingParameters=[(Assembly=&amp;quot;$(ReferenceAssembliesUri)/Microsoft/VBPowerPacks/v10.0/Microsoft.VisualBasic.PowerPacks.Vs.dll&amp;quot; Namespace=Microsoft.VisualBasic.PowerPacks Type=Shape)]))&quot;)" tag="DGQL" />
+              <reference Id="5b936fa9-85b3-4b35-9969-177e0c9c0495" handle="(Assembly=&quot;file:///E:/Pedro Carlos/Works/C%2523/Graph/Visual/bin/Debug/Visual.exe&quot; Namespace=Visual Type=MiFormaContenedor Member=(Name=Add OverloadingParameters=[(Assembly=&quot;$(ReferenceAssembliesUri)/Microsoft/VBPowerPacks/v10.0/Microsoft.VisualBasic.PowerPacks.Vs.dll&quot; Namespace=Microsoft.VisualBasic.PowerPacks Type=Shape)]))" tag="DGML" />
+            </referencesInternal>
+            <sendEvent>
+              <messageOccurrenceSpecificationMoniker Id="02db1557-e821-44d0-a4f9-83b753954cc5" LastKnownName="MessageOccurrenceSpecification" />
+            </sendEvent>
+            <receiveEvent>
+              <messageOccurrenceSpecificationMoniker Id="d3d6def6-aab1-44a9-8568-b760a9ed4a7f" LastKnownName="MessageOccurrenceSpecification" />
+            </receiveEvent>
+          </message>
+          <message Id="1edc4d97-c9b4-43bb-885c-c41168cf3315" name="Add" messageKind="Complete" messageSort="SynchCall" createSelfMessage="false" signatureText="myShapeContainer.Shapes.Add(nuevaForma)">
+            <referencesInternal>
+              <reference Id="b4878806-a8ef-41fd-bece-6b685c2f640f" handle="+ Id.Equals(&quot;Microsoft.Solution.ClassView&quot;) /&#xD;&#xA;/&#xD;&#xA;+ Id.EqualsIgnoreCase(&quot;(Namespace=Microsoft.VisualBasic.PowerPacks)&quot;)/&#xD;&#xA;&quot;Microsoft.Contains&quot;/&#xD;&#xA;+ Id.EqualsIgnoreCase(&quot;(Assembly=&amp;quot;$(ReferenceAssembliesUri)/Microsoft/VBPowerPacks/v10.0/Microsoft.VisualBasic.PowerPacks.Vs.dll&amp;quot; Namespace=Microsoft.VisualBasic.PowerPacks Type=ShapeCollection)&quot;)/&#xD;&#xA;&quot;Microsoft.Contains&quot;/&#xD;&#xA;+ Id.EqualsIgnoreCase(&quot;(Assembly=&amp;quot;$(ReferenceAssembliesUri)/Microsoft/VBPowerPacks/v10.0/Microsoft.VisualBasic.PowerPacks.Vs.dll&amp;quot; Namespace=Microsoft.VisualBasic.PowerPacks Type=ShapeCollection Member=(Name=Add OverloadingParameters=[(Assembly=&amp;quot;$(ReferenceAssembliesUri)/Microsoft/VBPowerPacks/v10.0/Microsoft.VisualBasic.PowerPacks.Vs.dll&amp;quot; Namespace=Microsoft.VisualBasic.PowerPacks Type=Shape)]))&quot;)" tag="DGQL" />
+              <reference Id="712cd5bf-2967-4d22-a5a1-30e67e3cf52e" handle="(Assembly=&quot;$(ReferenceAssembliesUri)/Microsoft/VBPowerPacks/v10.0/Microsoft.VisualBasic.PowerPacks.Vs.dll&quot; Namespace=Microsoft.VisualBasic.PowerPacks Type=ShapeCollection Member=(Name=Add OverloadingParameters=[(Assembly=&quot;$(ReferenceAssembliesUri)/Microsoft/VBPowerPacks/v10.0/Microsoft.VisualBasic.PowerPacks.Vs.dll&quot; Namespace=Microsoft.VisualBasic.PowerPacks Type=Shape)]))" tag="DGML" />
+            </referencesInternal>
+            <sendEvent>
+              <messageOccurrenceSpecificationMoniker Id="a3c1035e-5e74-4b08-bf32-78581df2e30c" LastKnownName="MessageOccurrenceSpecification" />
+            </sendEvent>
+            <receiveEvent>
+              <messageOccurrenceSpecificationMoniker Id="60fd443f-436f-4ab2-857f-f59ce74d926d" LastKnownName="MessageOccurrenceSpecification" />
+            </receiveEvent>
+          </message>
+          <message Id="e5e25da7-1a18-432a-9e04-1912eb95c8db" name="&lt;&lt;return&gt;&gt;" messageKind="Complete" messageSort="Reply" createSelfMessage="false">
+            <sendEvent>
+              <messageOccurrenceSpecificationMoniker Id="09f5ed09-a85d-4104-b7ea-6fb30e856465" LastKnownName="MessageOccurrenceSpecification" />
+            </sendEvent>
+            <receiveEvent>
+              <messageOccurrenceSpecificationMoniker Id="370f794e-2ed5-4061-a337-e8f49279e49d" LastKnownName="MessageOccurrenceSpecification" />
+            </receiveEvent>
+          </message>
+          <message Id="d61b690f-6ed5-4138-97dc-4b2664edde23" name="&lt;&lt;return&gt;&gt;" messageKind="Complete" messageSort="Reply" createSelfMessage="false">
+            <sendEvent>
+              <messageOccurrenceSpecificationMoniker Id="7201f58d-5c62-4192-a3d6-fba47901da5a" LastKnownName="MessageOccurrenceSpecification" />
+            </sendEvent>
+            <receiveEvent>
+              <messageOccurrenceSpecificationMoniker Id="b74d41dc-20ea-4461-a9e5-897fdb9d377a" LastKnownName="MessageOccurrenceSpecification" />
+            </receiveEvent>
+          </message>
+        </messages>
+      </interaction>
+    </packageHasNamedElement>
+    <packageHasNamedElement>
+      <executionEvent Id="71b34e60-9d56-4539-8808-fca22ec9f455" name="ExecutionEvent" />
+    </packageHasNamedElement>
+    <packageHasNamedElement>
+      <executionEvent Id="a9373ca9-2a24-425d-b6e3-f583dfd1d213" name="ExecutionEvent" />
+    </packageHasNamedElement>
+    <packageHasNamedElement>
+      <executionEvent Id="ddf9c4b0-0d58-4bd0-9c7c-773f66c42b70" name="ExecutionEvent" />
+    </packageHasNamedElement>
+    <packageHasNamedElement>
+      <executionEvent Id="104cf3f8-a3cd-4aa0-a5ab-e22ece59a341" name="ExecutionEvent" />
+    </packageHasNamedElement>
+    <packageHasNamedElement>
+      <executionEvent Id="14484995-b7ed-4008-9075-667b2218f76f" name="ExecutionEvent" />
+    </packageHasNamedElement>
+    <packageHasNamedElement>
+      <executionEvent Id="39143dcf-6f43-480a-9878-88b36d5416e6" name="ExecutionEvent" />
+    </packageHasNamedElement>
+    <packageHasNamedElement>
+      <executionEvent Id="1baf2270-7df3-4824-b28a-31a177306289" name="ExecutionEvent" />
+    </packageHasNamedElement>
+    <packageHasNamedElement>
+      <executionEvent Id="4d42e34f-a86e-44a6-bd40-d28f7adafd0b" name="ExecutionEvent" />
+    </packageHasNamedElement>
+    <packageHasNamedElement>
+      <executionEvent Id="e37dcb59-781d-40c7-99fb-9ff7bb719bc7" name="ExecutionEvent" />
+    </packageHasNamedElement>
+    <packageHasNamedElement>
+      <executionEvent Id="0b955617-c12d-4ae8-940c-b15b8d0aa61a" name="ExecutionEvent" />
+    </packageHasNamedElement>
+    <packageHasNamedElement>
+      <executionEvent Id="447c0b4b-769a-4832-a826-a8bc1cb02a5d" name="ExecutionEvent" />
+    </packageHasNamedElement>
+    <packageHasNamedElement>
+      <executionEvent Id="16b5f0f2-a886-4cb5-9848-edeabd55dda5" name="ExecutionEvent" />
+    </packageHasNamedElement>
+  </packagedElements>
+</SequenceDesignerModel>

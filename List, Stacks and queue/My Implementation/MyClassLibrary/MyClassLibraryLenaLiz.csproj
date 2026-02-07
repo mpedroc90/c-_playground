@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="Windows-1252"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="4.0">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>8.0.50727</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{6851B344-EA86-4DC5-84A5-67366F6980DF}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Proyecto</RootNamespace>
+    <AssemblyName>MyClassLibrary</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <OldToolsVersion>2.0</OldToolsVersion>
+    <UpgradeBackupLocation />
+    <TargetFrameworkProfile />
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <CodeAnalysisRuleSet>AllRules.ruleset</CodeAnalysisRuleSet>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <CodeAnalysisRuleSet>AllRules.ruleset</CodeAnalysisRuleSet>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Heap\IHeap.cs" />
+    <Compile Include="Heap\MyHeap.cs" />
+    <Compile Include="Heap\MySequencialHeap.cs" />
+    <Compile Include="Métodos de Ordenamineto\Sorting.cs" />
+    <Compile Include="árboles\IBinaryTree.cs" />
+    <Compile Include="árboles\IMyCollections.cs" />
+    <Compile Include="árboles\INTree.cs" />
+    <Compile Include="árboles\ITree.cs" />
+    <Compile Include="árboles\MyBinaryTree.cs" />
+    <Compile Include="árboles\MyNode\MyBinaryTreeNode.cs" />
+    <Compile Include="árboles\MyCollection.cs" />
+    <Compile Include="árboles\MyNTree.cs" />
+    <Compile Include="árboles\MyNode\MyNTreeNode.cs" />
+    <Compile Include="árboles\MyTree.cs" />
+    <Compile Include="Pilas\MyFixedSequentialStack.cs" />
+    <Compile Include="Listas\MyInfiniteArrayList.cs" />
+    <Compile Include="Listas\MyNode\MyDoubleNode.cs" />
+    <Compile Include="Listas\MyCircularLinkedList1.cs" />
+    <Compile Include="Listas\MyDoubleLinkedList.cs" />
+    <Compile Include="Listas\MyDoubleCircularLinkedList.cs" />
+    <Compile Include="Pilas\MyInfiniteSequentialStack.cs" />
+    <Compile Include="Pilas\MyLinkedStack.cs" />
+    <Compile Include="Colas\MyQueue.cs" />
+    <Compile Include="Colas\MySequentialQueue.cs" />
+    <Compile Include="Colas\MyFixedSequentialQueue.cs" />
+    <Compile Include="Colas\MyInfiniteSequentialQueue.cs" />
+    <Compile Include="Colas\MyLinkedQueue.cs" />
+    <Compile Include="Colas\IQueue.cs" />
+    <Compile Include="Listas\MyLinkedList.cs" />
+    <Compile Include="Pilas\IStack.cs" />
+    <Compile Include="Listas\IList.cs" />
+    <Compile Include="Listas\MyFixedArrayList.cs" />
+    <Compile Include="Listas\MyArrayList.cs" />
+    <Compile Include="Listas\MyList.cs" />
+    <Compile Include="Listas\MyNode\MyNode.cs" />
+    <Compile Include="Pilas\MySequentialStack.cs" />
+    <Compile Include="Listas\MySimpleLinkedList.cs" />
+    <Compile Include="Pilas\MyStack.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Diagrama de clases\JerarquíaClases.cd" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include="Microsoft.Net.Client.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1 Client Profile</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Windows.Installer.3.1">
+      <Visible>False</Visible>
+      <ProductName>Windows Installer 3.1</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

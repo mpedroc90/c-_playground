@@ -1,0 +1,42 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio 2010
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Genetic Algorithm", "Genetic Algorithm\Genetic Algorithm.csproj", "{BD18E68B-1F05-40FE-A727-451EAF253932}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "n-Reinas", "..\n-Reinas\n-Reinas.csproj", "{EB819147-EC06-4B21-9510-EA2591461F98}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|Mixed Platforms = Debug|Mixed Platforms
+		Debug|x86 = Debug|x86
+		Release|Any CPU = Release|Any CPU
+		Release|Mixed Platforms = Release|Mixed Platforms
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BD18E68B-1F05-40FE-A727-451EAF253932}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BD18E68B-1F05-40FE-A727-451EAF253932}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BD18E68B-1F05-40FE-A727-451EAF253932}.Debug|Mixed Platforms.ActiveCfg = Debug|Any CPU
+		{BD18E68B-1F05-40FE-A727-451EAF253932}.Debug|Mixed Platforms.Build.0 = Debug|Any CPU
+		{BD18E68B-1F05-40FE-A727-451EAF253932}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{BD18E68B-1F05-40FE-A727-451EAF253932}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BD18E68B-1F05-40FE-A727-451EAF253932}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BD18E68B-1F05-40FE-A727-451EAF253932}.Release|Mixed Platforms.ActiveCfg = Release|Any CPU
+		{BD18E68B-1F05-40FE-A727-451EAF253932}.Release|Mixed Platforms.Build.0 = Release|Any CPU
+		{BD18E68B-1F05-40FE-A727-451EAF253932}.Release|x86.ActiveCfg = Release|Any CPU
+		{EB819147-EC06-4B21-9510-EA2591461F98}.Debug|Any CPU.ActiveCfg = Debug|x86
+		{EB819147-EC06-4B21-9510-EA2591461F98}.Debug|Mixed Platforms.ActiveCfg = Debug|x86
+		{EB819147-EC06-4B21-9510-EA2591461F98}.Debug|Mixed Platforms.Build.0 = Debug|x86
+		{EB819147-EC06-4B21-9510-EA2591461F98}.Debug|x86.ActiveCfg = Debug|x86
+		{EB819147-EC06-4B21-9510-EA2591461F98}.Debug|x86.Build.0 = Debug|x86
+		{EB819147-EC06-4B21-9510-EA2591461F98}.Release|Any CPU.ActiveCfg = Release|x86
+		{EB819147-EC06-4B21-9510-EA2591461F98}.Release|Mixed Platforms.ActiveCfg = Release|x86
+		{EB819147-EC06-4B21-9510-EA2591461F98}.Release|Mixed Platforms.Build.0 = Release|x86
+		{EB819147-EC06-4B21-9510-EA2591461F98}.Release|x86.ActiveCfg = Release|x86
+		{EB819147-EC06-4B21-9510-EA2591461F98}.Release|x86.Build.0 = Release|x86
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,2 @@
+D:\Universidad\WorkWithList\obj\Debug\WorkWithList.exe
+D:\Universidad\WorkWithList\obj\Debug\WorkWithList.pdb

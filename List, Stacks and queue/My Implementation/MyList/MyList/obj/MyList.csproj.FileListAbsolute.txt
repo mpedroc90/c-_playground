@@ -1,0 +1,5 @@
+D:\Universidad\Pedro Carlos\MyList\MyList\bin\Debug\MyList.dll
+D:\Universidad\Pedro Carlos\MyList\MyList\bin\Debug\MyList.pdb
+D:\Universidad\Pedro Carlos\MyList\MyList\obj\Debug\ResolveAssemblyReference.cache
+D:\Universidad\Pedro Carlos\MyList\MyList\obj\Debug\MyList.dll
+D:\Universidad\Pedro Carlos\MyList\MyList\obj\Debug\MyList.pdb
